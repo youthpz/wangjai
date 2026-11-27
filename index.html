@@ -1070,6 +1070,19 @@ details.acc summary{color:var(--ink)}
 .gw-c{flex:0 0 80%;scroll-snap-align:center;padding:0 14px 12px}.gw-c:hover{transform:none}.gw-art{height:84px;margin:0 -14px 10px}.gw-hd{margin:10px 0 6px;gap:10px}.gw-ic{width:36px;height:36px;border-radius:10px}.gw-ic svg{width:19px;height:19px}.gw-hd h4{font-size:15.5px}.gw-c p{font-size:13px;margin-bottom:10px}.gw-ft{padding-top:10px}.gw-ft span{font-size:12px;margin-bottom:6px}.gw-ft b{font-size:21px;padding:7px}
 .gw-dots{display:flex;justify-content:center;gap:6px;margin-top:2px}.gw-dots i{width:6px;height:6px;border-radius:50%;background:var(--line)}.gw-dots i.on{background:var(--gap);width:16px;border-radius:3px}}
 @media(min-width:761px){.gw-dots,.gw-sw{display:none}}.gw-sw{text-align:center;font-size:12px;color:var(--mute);margin:6px 0 0}
+
+@media print{@page{size:A4;margin:12mm}
+ body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .rv,.rv-img{opacity:1!important;transform:none!important}
+ .noprint,.gw-dots,.gw-sw,.rnext,.rtabs{display:none!important}
+ .rsec,.rd-st,.road,.fam-cards,.gw,.cmap-w{break-inside:auto!important}
+ .gw{display:grid!important;grid-template-columns:repeat(2,1fr)!important;overflow:visible!important;margin:0!important;padding:0!important;gap:10px!important}
+ .gw-c{flex:none!important;box-shadow:none!important;padding:0 14px 12px!important}.gw-art{height:76px!important;margin:0 -14px 8px!important}
+ .gw-c,.fam-c,.fam-rw,.rd-st li,.rd-h,.cmap tr,.case,.cmp,.cmps>*,.wi-out div,.plan li,.ex-grid>*,tr,.disclaimer,details.acc,.gw-hd,p{break-inside:avoid}
+ .rsec-h,h1,h2,h3,h4,.rd-h,summary{break-after:avoid}
+ .cmap-w{overflow:visible!important}.cmap{min-width:0!important}
+ .rpanel{margin-top:14px}
+}
 </style>
 </head>
 <body data-mode="landing">
@@ -1800,7 +1813,7 @@ function covMap(R){
 }
 function budgetBlock(){
   const inc=S.ans.income||0, def=Math.max(500,Math.round(inc*0.1/500)*500);
-  return `<section class="rsec rv"><div class="rsec-h"><span class="eyebrow">เริ่มจากงบ</span><h2>มีงบเดือนละเท่าไร เริ่มได้แค่ไหน</h2><p>ใส่งบที่จ่ายไหวจริง ระบบจะบอกว่าเงินก้อนนี้พาไปถึงไหน โดยไม่ต้องเพิ่มรายจ่ายใหม่ทันที</p></div>
+  return `<section class="rsec rv noprint"><div class="rsec-h"><span class="eyebrow">เริ่มจากงบ</span><h2>มีงบเดือนละเท่าไร เริ่มได้แค่ไหน</h2><p>ใส่งบที่จ่ายไหวจริง ระบบจะบอกว่าเงินก้อนนี้พาไปถึงไหน โดยไม่ต้องเพิ่มรายจ่ายใหม่ทันที</p></div>
     <div class="wi"><label for="bud">งบต่อเดือน <b id="budv"></b></label><input id="bud" class="rng" type="range" min="0" max="20000" step="500" value="${Math.min(20000,def)}">
     <div class="wi-out" id="budo"></div>
     <p class="disc-small" style="margin-top:14px">การเก็บเงินเองไม่มีค่าใช้จ่ายเพิ่ม แต่ต้องใช้เวลา ส่วนประกันโอนความเสี่ยงได้หลังพ้นระยะรอคอย แลกกับเบี้ยที่ต้องจ่ายต่อเนื่อง ราคาจริงขึ้นกับอายุและสุขภาพ ต้องขอใบเสนอราคาจากตัวแทนหรือนายหน้าที่มีใบอนุญาต เครื่องมือนี้จึงไม่ประมาณเบี้ยให้</p></div></section>`;
@@ -1897,6 +1910,8 @@ function whyBlock(R){
      <p>${r[3]}</p>
      <div class="gw-ft"><span>${r[4]}</span><b class="num">${r[5]} <small>บาท</small></b></div></article>`).join("")}</div>${L.length>1?`<div class="gw-dots" aria-hidden="true">${L.map((_,i)=>`<i class="${i?"":"on"}"></i>`).join("")}</div><p class="gw-sw">เลื่อนซ้าย-ขวาเพื่อดูสาเหตุถัดไป</p>`:""}</section>`;
 }
+window.addEventListener("beforeprint",()=>{ document.querySelectorAll(".rv,.rv-img").forEach(e=>e.classList.add("in")); document.querySelectorAll("details:not([open])").forEach(d=>{d.open=true;d.dataset.po=1;}); });
+window.addEventListener("afterprint",()=>{ document.querySelectorAll("details[data-po]").forEach(d=>{d.open=false;delete d.dataset.po;}); });
 function setRTab(n){
   document.querySelectorAll(".rtab").forEach((b,i)=>{ b.setAttribute("aria-selected",String(i===n)); b.tabIndex=i===n?0:-1; });
   document.querySelectorAll(".rpanel").forEach((p,i)=>{ p.hidden=i!==n; if(i===n) p.querySelectorAll(".rv").forEach(e=>e.classList.add("in")); });
@@ -1948,7 +1963,7 @@ function renderResult(){
 
     <div class="rpanel" id="rp2" role="tabpanel" aria-labelledby="rt2" hidden>
       ${budgetBlock()}
-      <section class="rsec rv"><div class="rsec-h"><span class="eyebrow">ลองปรับ</span><h2>ถ้าเกิดอะไรขึ้น หรือถ้าเพิ่มความคุ้มครอง</h2><p>เลื่อนหรือติ๊กเพื่อดูผลทันที ตัวเลขนี้ไม่ได้บันทึกที่ไหน</p></div>
+      <section class="rsec rv noprint"><div class="rsec-h"><span class="eyebrow">ลองปรับ</span><h2>ถ้าเกิดอะไรขึ้น หรือถ้าเพิ่มความคุ้มครอง</h2><p>เลื่อนหรือติ๊กเพื่อดูผลทันที ตัวเลขนี้ไม่ได้บันทึกที่ไหน</p></div>
         <div class="wi">
           <label class="wtog" for="w4"><span>ถ้าออกจากงาน (ประกันกลุ่มของบริษัทหายไป)</span><input id="w4" type="checkbox"></label>
           <label for="w1">เงินก้อนเมื่อเป็นโรคร้ายแรง <b id="w1v">+0</b></label><input id="w1" class="rng" type="range" min="0" max="2000000" step="100000" value="0">
@@ -1968,9 +1983,9 @@ function renderResult(){
         </div></section>
     </div>
 
-    <section class="rsec rep-end"><div class="rsec-h"><span class="eyebrow">เก็บผลไว้</span><h2>ดูตัวเลขครบแล้ว</h2><p>${S.test?"ไปทำแบบทดสอบหลังใช้ต่อ เพื่อสร้างรหัสส่งทีม":"บันทึกรายงานนี้เป็น PDF หรือลองประเมินใหม่"}</p></div>
+    <section class="rsec rep-end"><div class="rsec-h"><span class="eyebrow">เก็บผลไว้</span><h2>ดูตัวเลขครบแล้ว</h2><p>${S.test?"บันทึกเป็น PDF ได้ แล้วไปทำแบบทดสอบหลังใช้ต่อ เพื่อสร้างรหัสส่งทีม":"บันทึกรายงานนี้เป็น PDF หรือลองประเมินใหม่"}</p></div>
       <div class="rep-acts end">
-        ${S.test?`<button class="btn btn-dark" onclick="go('quizPost')">ทำแบบทดสอบหลังใช้ ${ICON.right}</button>`:`<button class="btn btn-dark" onclick="window.print()">${ICON.print} บันทึกเป็น PDF</button>`}
+        ${S.test?`<button class="btn btn-dark" onclick="go('quizPost')">ทำแบบทดสอบหลังใช้ ${ICON.right}</button><button class="btn btn-line" onclick="window.print()">${ICON.print} บันทึกเป็น PDF</button>`:`<button class="btn btn-dark" onclick="window.print()">${ICON.print} บันทึกเป็น PDF</button>`}
         <button class="btn btn-line" onclick="start(${S.test})">${ICON.redo} ประเมินใหม่</button>
         <button class="btn btn-line" onclick="go('home')">${ICON.home} หน้าแรก</button>
       </div></section>
