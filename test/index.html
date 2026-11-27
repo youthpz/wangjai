@@ -1083,6 +1083,27 @@ details.acc summary{color:var(--ink)}
  .cmap-w{overflow:visible!important}.cmap{min-width:0!important}
  .rpanel{margin-top:14px}
 }
+
+#psum{display:none}
+@media print{@page{size:A4;margin:10mm}
+ #app>*:not(#psum),.flow-top,.flow-foot,.topnav,footer,.m-cta,.landing,.band{display:none!important}
+ #psum{display:block!important}
+ body,#app{background:#fff!important;padding:0!important;margin:0!important}
+}
+.ps{font-family:var(--sans);color:#1f2329;font-size:12px;line-height:1.5}
+.ps-h{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid #c08a5b;padding-bottom:10px;margin-bottom:14px}
+.ps-brand{font-weight:700;color:#c08a5b;font-size:13px}.ps-h h1{margin:2px 0 0;font-size:22px}.ps-d{text-align:right;font-size:11px;color:#6b6f76}
+.ps-sec{margin:0 0 10px;break-inside:avoid}.ps-sec h2{font-size:15px;margin:0 0 6px;padding-left:8px;border-left:4px solid #e07a62}.ps-sec p{margin:0 0 4px}
+.ps-two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ps-box{border:1px solid #ecd9cf;background:#fdf5f1;border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:3px}
+.ps-k{font-weight:700;font-size:13.5px}.ps-big{font-size:26px;color:#c0533a;line-height:1.1}.ps-big small{font-size:13px}.ps-s{font-size:11px;color:#6b6f76}
+.ps-bar{height:8px;border-radius:6px;background:#f0d9cf;overflow:hidden;margin-top:4px}.ps-bar i{display:block;height:100%;background:#4e8a6b}
+.ps-hn{display:flex;justify-content:space-between;font-size:11.5px}
+.ps-hl{background:#fbefec;border-radius:8px;padding:6px 10px}
+.ps-t{width:100%;border-collapse:collapse}.ps-t td{border-bottom:1px solid #eee;padding:4px 6px;vertical-align:top}.ps-t td.n{width:20px;font-weight:700;color:#e07a62}.ps-t td span{display:block;font-size:11px;color:#6b6f76}.ps-t td.v{text-align:right;white-space:nowrap;font-size:11px;color:#6b6f76}.ps-t td.v b{font-size:13px;color:#c0533a}
+.ps-road{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.ps-st{border:1px solid #eee;border-radius:10px;padding:8px 10px}.ps-st b{font-size:12.5px}.ps-st ul,.ps-q{margin:4px 0 0;padding-left:16px}.ps-st li,.ps-q li{margin:2px 0}
+.ps-f{margin-top:16px;border-top:1px solid #ddd;padding-top:8px;font-size:10px;color:#6b6f76}
+
 </style>
 </head>
 <body data-mode="landing">
@@ -1912,6 +1933,28 @@ function whyBlock(R){
 }
 window.addEventListener("beforeprint",()=>{ document.querySelectorAll(".rv,.rv-img").forEach(e=>e.classList.add("in")); document.querySelectorAll("details:not([open])").forEach(d=>{d.open=true;d.dataset.po=1;}); });
 window.addEventListener("afterprint",()=>{ document.querySelectorAll("details[data-po]").forEach(d=>{d.open=false;delete d.dataset.po;}); });
+
+function summarySheet(R){
+  const x=S.ans, f=careFlow(x), inc=x.income||0, rw=runway(x,R), why=gapWhy(R);
+  const date=new Date().toLocaleDateString("th-TH",{day:"numeric",month:"long",year:"numeric"});
+  const box=(t,gap,have,need,cov)=>`<div class="ps-box"><span class="ps-k">${t}</span><b class="ps-big">${gap?fmt(gap):"0"} <small>บาท</small></b><span class="ps-s">เงินที่ยังขาด</span><div class="ps-bar"><i style="width:${Math.round(cov*100)}%"></i></div><div class="ps-hn"><span>มีแล้ว ${fmt(have)}</span><span>ควรมี ${fmt(need)}</span></div><span class="ps-s">มีความคุ้มครอง ${Math.round(cov*100)}% ของที่ควรมี</span></div>`;
+  const care=[["คนในบ้าน",f.home],["ลูก (ค่าเรียน)",f.kids],["พ่อแม่",f.parent],["ผ่อนหนี้",f.debt]].filter(c=>c[1]>0);
+  const tot=care.reduce((s,c)=>s+c[1],0);
+  const emerg=(x.hh||0)*3, grp=(x.groupLife||0)+(x.groupHealth||0)>0;
+  const today=[grp?"ถามฝ่ายบุคคล: ประกันกลุ่มคุ้มครองเท่าไร และถ้าลาออกแปลงเป็นกรมธรรม์ส่วนตัวได้ไหม":"ถามฝ่ายบุคคลว่ามีสวัสดิการอะไรบ้าง","เช็กสิทธิ์ประกันสังคมในแอป SSO Connect","จดกรมธรรม์ เงินออม PVD และผู้รับผลประโยชน์ไว้ที่เดียว แล้วบอกคนในบ้าน"];
+  const month=[(x.savings||0)<emerg?`เริ่มเก็บเงินสำรองฉุกเฉิน ให้ถึง ${fmt(emerg)} บาท (ค่าใช้จ่ายบ้าน 3 เดือน)`:"รักษาเงินสำรองฉุกเฉินไว้ ไม่ดึงไปใช้เรื่องอื่น"];
+  const ready=[...(R.gapC>0?[`ปิดช่องว่างกรณีป่วยหนัก ${fmt(R.gapC)} บาท: ประกันสุขภาพ + โรคร้ายแรงแบบเงินก้อน`]:[]),...(R.gapD>0?[`ปิดช่องว่างกรณีเสียชีวิต ${fmt(R.gapD)} บาท: ประกันชีวิตแบบเน้นความคุ้มครอง${R.J>0?` ~${R.J} ปี`:""}`]:[]),"ทบทวนทุกปี หรือเมื่อมีลูก ซื้อบ้าน เปลี่ยนงาน"];
+  const ol=(t,a)=>`<div class="ps-st"><b>${t}</b><ul>${a.map(s=>`<li>${s}</li>`).join("")}</ul></div>`;
+  return `<div class="ps">
+   <header class="ps-h"><div><span class="ps-brand">Wangjai วางใจ</span><h1>สรุปความคุ้มครองของคุณ</h1></div><div class="ps-d">${date}<br>คำนวณในเครื่องคุณ ไม่มีการเก็บข้อมูล</div></header>
+   <section class="ps-sec"><div class="ps-two">${box("ถ้าคุณเสียชีวิต",R.gapD,R.haveD,R.needD,R.covD)}${box(`ถ้าป่วยหนัก หยุดงาน ${A.k_months} เดือน`,R.gapC,R.haveC,R.needC,R.covC)}</div></section>
+   ${care.length?`<section class="ps-sec"><h2>รายได้ของคุณกำลังดูแลใคร</h2><p>ทุกเดือน <b>${inc?Math.round(tot/inc*100):0}%</b> ของรายได้ (${fmt(tot)} จาก ${fmt(inc)} บาท): ${care.map(c=>`${c[0]} ${fmt(c[1])}`).join(" · ")}</p>${rw.care>0?`<p class="ps-hl">ถ้าวันนี้คุณไม่อยู่ เงินที่มีดูแลครอบครัวได้ประมาณ <b>${rw.left<=0?"ไม่พอแม้แต่ปิดหนี้":ymTxt(rw.months)}</b>${rw.need?` จากที่ต้องดูแลอีก ${Math.round(rw.need)} ปี`:""}</p>`:""}</section>`:""}
+   ${why.length?`<section class="ps-sec"><h2>ทำไมเงินส่วนนี้ยังขาด</h2><table class="ps-t">${why.map((r,i)=>`<tr><td class="n">${i+1}</td><td><b>${r[2]}</b><span>${r[1]}</span></td><td class="v">${r[4]}<br><b>${r[5]} บาท</b></td></tr>`).join("")}</table></section>`:""}
+   <section class="ps-sec"><h2>สิ่งที่ควรทำ</h2><div class="ps-road">${ol("1. วันนี้ (ไม่เสียเงิน)",today)}${ol("2. เดือนนี้",month)}${ol("3. เมื่อพร้อม",ready)}</div></section>
+   <section class="ps-sec"><h2>คำถามที่ควรถามตัวแทนหรือนายหน้าที่มีใบอนุญาต</h2><ul class="ps-q"><li>ระยะรอคอยกี่วัน และมีโรคที่ไม่คุ้มครองอะไรบ้าง (ส่วนใหญ่ 30–120 วัน)</li><li>ต่ออายุได้ถึงอายุเท่าไร เบี้ยขึ้นตามอายุไหม</li><li>ต้องสำรองจ่ายก่อน หรือเคลมตรงกับโรงพยาบาลได้</li><li>ถ้าหยุดจ่ายเบี้ย ความคุ้มครองเป็นอย่างไร</li></ul></section>
+   <div class="ps-f">สมมติฐานหลัก: ค่ารักษาป่วยหนัก ${fmt(A.T_ci)} บาท · หยุดงาน ${A.k_months} เดือน · ประกันสังคมจ่ายเงินทดแทนสูงสุดเดือนละ ${fmt(A.sso_sick)} บาท · ดูแลพ่อแม่ ${A.parent_years} ปี<br>รายงานนี้จัดทำเพื่อการศึกษา เป็นการประมาณจากคำตอบของคุณ ไม่ใช่คำแนะนำทางการเงิน หรือการเสนอขายประกันภัย · บอกเพียงประเภทความคุ้มครอง ไม่เสนอแบบประกันหรือบริษัทใด<br>จัดทำโดยทีมนิสิตกลุ่มที่ 14 · 101 Final Case Competition 2026 จุฬาลงกรณ์มหาวิทยาลัย</div>
+  </div>`;
+}
 function setRTab(n){
   document.querySelectorAll(".rtab").forEach((b,i)=>{ b.setAttribute("aria-selected",String(i===n)); b.tabIndex=i===n?0:-1; });
   document.querySelectorAll(".rpanel").forEach((p,i)=>{ p.hidden=i!==n; if(i===n) p.querySelectorAll(".rv").forEach(e=>e.classList.add("in")); });
@@ -1927,7 +1970,7 @@ function renderResult(){
     : `ความคุ้มครองที่คุณมีครอบคลุมทั้งสองกรณีแล้ว ตามสมมติฐานของเครื่องมือนี้`;
   const sayD = (R.gapD?`เงินที่ครอบครัวต้องหาเพิ่มเอง เพื่อใช้ชีวิตใกล้เคียงเดิม${R.J>0?` จนลูกคนเล็กอายุ ${A.grad_age} ปี`:""}`:"สิ่งที่มีอยู่ครอบคลุมแล้ว")+` · ก้อนใหญ่สุดคือ <b>${bigD[0]}</b> ${fmtM(bigD[1])} บาท`;
   const sayC = (R.gapC?`ค่ารักษาและค่าใช้จ่ายบ้านช่วงหยุดงาน ${A.k_months} เดือน ที่ยังไม่มีเงินรองรับ`:"สิ่งที่มีอยู่รองรับได้แล้ว")+` · ก้อนใหญ่สุดคือ <b>${bigC[0]}</b> ${fmtM(bigC[1])} บาท`;
-  app.innerHTML=`
+  app.innerHTML=`<div id="psum">${summarySheet(R)}</div>
   <header class="rep-head"><div class="wrap">
     <div class="rep-meta"><span class="eyebrow">รายงานความคุ้มครองของคุณ</span><span class="id">${date} · คำนวณในเครื่องคุณ ไม่มีการเก็บข้อมูล</span></div>
     <div class="ov">
