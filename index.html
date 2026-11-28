@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wangjai วางใจ — ประเมินช่องว่างความคุ้มครอง</title>
-<meta name="description" content="เห็นช่องว่างระหว่างความคุ้มครองที่คุณมี กับเงินที่ครอบครัวต้องใช้จริง ใช้เวลาประมาณ 4 นาที คำนวณในเครื่องคุณ ไม่เก็บข้อมูล">
+<meta name="description" content="เห็นช่องว่างระหว่างความคุ้มครองที่คุณมี กับเงินที่ครอบครัวต้องใช้จริง ใช้เวลาประมาณ 4 นาที ระบบประมวลผลข้อมูลบนอุปกรณ์ของคุณ โดยไม่มีการจัดเก็บหรือส่งข้อมูลไปยังเซิร์ฟเวอร์">
 <meta name="theme-color" content="#0b1526">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600&family=Manrope:wght@200;300;400;500;600;700&family=Noto+Serif+Thai:wght@400;500;600&display=swap" rel="stylesheet">
@@ -1096,7 +1096,7 @@ details.acc summary{color:var(--ink)}
 .ps-sec{margin:0 0 10px;break-inside:avoid}.ps-sec h2{font-size:15px;margin:0 0 6px;padding-left:8px;border-left:4px solid #e07a62}.ps-sec p{margin:0 0 4px}
 .ps-two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .ps-box{border:1px solid #ecd9cf;background:#fdf5f1;border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:3px}
-.ps-k{font-weight:700;font-size:13.5px}.ps-big{font-size:26px;color:#c0533a;line-height:1.1}.ps-big small{font-size:13px}.ps-s{font-size:11px;color:#6b6f76}
+.ps-k{font-weight:700;font-size:13.5px}.ps-big{font-size:26px;color:#c0533a;line-height:1.1}.ps-big small{font-size:13px}.ps-s{font-size:11px;color:#6b6f76}.calc-l{margin-top:12px;padding:12px 14px;border:1px dashed var(--line,#e3ddd3);border-radius:12px;font-size:13.5px;line-height:1.65;color:#4a524d}.calc-l b{color:var(--forest,#1f2a36)}.calc-b{display:inline-flex;align-items:center;gap:4px;margin-top:8px;padding:6px 0;border:0;background:none;font:600 13.5px/1.3 inherit;color:var(--gold,#9a7b4f);cursor:pointer;text-decoration:underline;text-underline-offset:3px}.calc-b svg{width:14px;height:14px}details.uns{display:block;cursor:default}details.uns summary{display:flex;gap:8px;align-items:flex-start;cursor:pointer;list-style:none}details.uns summary::-webkit-details-marker{display:none}details.uns u{text-underline-offset:3px}.uns-t{width:100%;margin:10px 0 6px;border-collapse:collapse;font-size:13.5px}.uns-t th{text-align:left;font-weight:500;padding:6px 8px 6px 0;border-top:1px solid rgba(0,0,0,.08);vertical-align:top;width:42%}.uns-t td{padding:6px 0;border-top:1px solid rgba(0,0,0,.08)}.uns-t td small{display:block;color:#6b6f76;font-size:12px}details.uns p{font-size:12.5px;margin:4px 0 0;color:#6b6f76}#calcD,#calcC,#calcA{scroll-margin-top:130px}.asm-h{margin:20px 0 4px;font-size:15px}.asm-p{margin:0 0 8px;font-size:12.5px;color:#6b6f76}@media print{.calc-b{display:none}}.ps-n{display:block;margin-top:4px;color:#8a5a2b;font-weight:600}.pay-top{display:block;margin-bottom:6px;font-weight:600;color:#6b4a1f}.pay-top b{display:block;font-size:22px;line-height:1.3;color:#3a2a14}.pay-top b small{font-size:13px;font-weight:500}.pay-f{display:block;margin-top:8px;padding-top:8px;border-top:1px dashed #ecd9ae;font-size:12px;line-height:1.6;color:#7a6a55}.say.pay-n{display:flex;gap:8px;align-items:flex-start;background:#fff6e5;border:1px solid #f0dfb8;font-size:14px}.say.pay-n svg{flex:none;width:18px;height:18px;margin-top:3px}
 .ps-bar{height:8px;border-radius:6px;background:#f0d9cf;overflow:hidden;margin-top:4px}.ps-bar i{display:block;height:100%;background:#4e8a6b}
 .ps-hn{display:flex;justify-content:space-between;font-size:11.5px}
 .ps-hl{background:#fbefec;border-radius:8px;padding:6px 10px}
@@ -1104,6 +1104,33 @@ details.acc summary{color:var(--ink)}
 .ps-road{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.ps-st{border:1px solid #eee;border-radius:10px;padding:8px 10px}.ps-st b{font-size:12.5px}.ps-st ul,.ps-q{margin:4px 0 0;padding-left:16px}.ps-st li,.ps-q li{margin:2px 0}
 .ps-f{margin-top:16px;border-top:1px solid #ddd;padding-top:8px;font-size:10px;color:#6b6f76}
 
+
+.mx{display:grid;grid-template-columns:28px 1fr;grid-template-rows:1fr auto;gap:8px}
+.mx-ax.y{grid-row:1;grid-column:1;display:flex;flex-direction:column;justify-content:space-around;align-items:center}
+.mx-ax.y span{writing-mode:vertical-rl;transform:rotate(180deg);font-size:12px;color:var(--mute);font-weight:600}
+.mx-ax.x{grid-row:2;grid-column:2;display:grid;grid-template-columns:1fr 1fr;text-align:center;font-size:12px;color:var(--mute);font-weight:600}
+.mx-g{grid-row:1;grid-column:2;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mx-c{border-radius:16px;padding:14px;border:1px solid var(--line);min-height:150px;display:flex;flex-direction:column}
+.mx-ch{display:flex;align-items:baseline;justify-content:space-between;gap:6px}.mx-ch b{font-size:16px}.mx-ch span{font-size:11.5px;font-weight:600;opacity:.7}
+.mx-c p{margin:4px 0 10px;font-size:13px;line-height:1.5;color:var(--mute)}
+.q-reduce{background:#eef5ef}.q-reduce .mx-ch{color:#2f5a3a}
+.q-avoid{background:#fff3e2}.q-avoid .mx-ch{color:#8a5a12}
+.q-retain{background:#eef2f8}.q-retain .mx-ch{color:#2d4a72}
+.q-transfer{background:#fbeae5}.q-transfer .mx-ch{color:#b0452e}
+.mx-chips{display:flex;flex-direction:column;gap:6px;margin-top:auto}
+.mx-chip{background:#fff;border-radius:10px;box-shadow:0 2px 8px -6px rgba(0,0,0,.3);border:1px solid transparent}
+.mx-chip[open]{border-color:var(--line)}
+.mx-chip summary{list-style:none;display:flex;gap:8px;align-items:flex-start;padding:7px 9px;cursor:pointer}.mx-chip summary::-webkit-details-marker{display:none}
+.mx-chip i{font-style:normal;flex:none;width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:700;background:var(--gap);color:#fff;margin-top:1px}
+.mx-chip.ok i{background:#4e8a6b}.mx-chip b{display:block;font-size:13.5px}.mx-chip small.st{display:block;font-size:12px;color:var(--gap);font-weight:600}.mx-chip.ok small.st{color:#2f6b4c}
+.mx-d{padding:0 10px 9px 35px}.mx-d p{margin:0 0 4px!important;font-size:12.5px!important;color:var(--ink)!important}.mx-d em{font-style:normal;font-weight:600;color:var(--mute)}
+.mx-lv{display:block;font-size:11.5px;color:var(--mute);margin-top:2px}
+.mx-sum{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:12px;font-size:13.5px;font-weight:600}.mx-sum i{font-style:normal;display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;color:#fff;font-size:11px;margin-right:4px}.mx-sum .ok i{background:#4e8a6b}.mx-sum .bad i{background:var(--gap)}.mx-sum .tip{font-weight:400;color:var(--mute);font-size:12.5px;margin-left:auto}
+.mx-none{font-size:12.5px;color:var(--mute);opacity:.7}
+@media(max-width:760px){.mx-sum .tip{margin-left:0;width:100%}.mx-d{padding-left:9px}.mx{grid-template-columns:20px 1fr}.mx-g{gap:6px}.mx-c{padding:10px;min-height:0;border-radius:12px}.mx-ch{flex-direction:column;gap:0}.mx-ch b{font-size:14px}.mx-c p{font-size:11.5px;margin-bottom:8px}.mx-chip{padding:6px 7px;gap:6px}.mx-chip b{font-size:12px}.mx-chip small{font-size:11px}.mx-ax.x{font-size:11px}}
+@media print{.mx-c{break-inside:avoid}}
+
+.rd-n{display:inline-block;font-size:11.5px;font-weight:600;color:var(--mute);margin-right:6px}.rd-u{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:var(--gap);border-radius:999px;padding:1px 8px;margin-left:4px;vertical-align:middle}.rd-st li small.rd-r{display:block;font-size:12px;color:var(--mute)}
 </style>
 </head>
 <body data-mode="landing">
@@ -1216,7 +1243,7 @@ details.acc summary{color:var(--ink)}
         <div><span class="eyebrow rv">สิ่งที่คุณจะได้</span></div>
         <ul>
           <li class="rv"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>ตัวเลขช่องว่าง ทั้งกรณีเสียชีวิตและป่วยหนัก</span></li>
-          <li class="rv" style="--d:.06s"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>ตำแหน่งของคุณ เทียบกับคนวัยเดียวกัน</span></li>
+          
           <li class="rv" style="--d:.12s"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>ที่มาของทุกตัวเลข แบบงบการเงิน</span></li>
           <li class="rv" style="--d:.18s"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>ลำดับสิ่งที่ควรทำก่อน ถ้างบจำกัด</span></li>
           <li class="rv" style="--d:.24s"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>ลองปรับตัวเลข แล้วเห็นผลทันที</span></li>
@@ -1271,7 +1298,7 @@ details.acc summary{color:var(--ink)}
     <div class="fprog"><b id="fprog"></b></div>
   </div>
   <main class="flow-body" id="app"></main>
-  <div class="flow-foot">เพื่อการศึกษา ไม่ใช่คำแนะนำทางการเงิน · คำนวณในเครื่องคุณ ไม่เก็บข้อมูล</div>
+  <div class="flow-foot">เพื่อการศึกษา ไม่ใช่คำแนะนำทางการเงิน · ระบบประมวลผลข้อมูลบนอุปกรณ์ของคุณ โดยไม่มีการจัดเก็บหรือส่งข้อมูลไปยังเซิร์ฟเวอร์</div>
 </div>
 
 <script>
@@ -1287,7 +1314,7 @@ const A = {
   parent_years: 20.4,    // B6
   final_exp: 100000,     // B7 ค่างานศพ
   sso_death: 50000,      // B8 ค่าทำศพประกันสังคม
-  T_ci: 1000000,         // B9 ค่ารักษาป่วยหนัก
+  T_ci: 500000,          // B9 ค่ารักษาป่วยหนัก (Finance ยืนยัน 28 พ.ย.: จากผลสำรวจ + Colab)
   k_months: 9,           // B10 เดือนที่ทำงานไม่ได้
   sso_sick: 8750,        // B11 เพดานเงินทดแทนป่วย/เดือน
   debt_rate: 0.0375,     // B12
@@ -1357,7 +1384,8 @@ function compute(x, a=A){
     mrta:(x.debtHome||0)*(x.mrta||0),
   };
   const k=a.k_months, T=a.T_ci;
-  const pay = x.debtPay!=null ? x.debtPay : ((x.debtHome||0)+(x.debtOther||0))*a.debt_rate;
+  const payUnknown = ((x.debtHome||0)+(x.debtOther||0))>0 && x.debtPay==null;
+  const pay = x.debtPay!=null ? x.debtPay : 0;   // ไม่ทราบยอดผ่อน: ไม่เดา ใช้ maxPay แทน
   const c = {
     treat: T,
     income: (a.sw_household*x.hh*share + a.sw_parent*x.parent)*k,
@@ -1374,7 +1402,8 @@ function compute(x, a=A){
   const needD=sum(d), haveD=sum(dh), needC=sum(c), haveC=sum(ch);
   return { d, dh, c, ch, needD, haveD, needC, haveC,
     gapD:Math.max(0,needD-haveD), gapC:Math.max(0,needC-haveC),
-    covD:needD?Math.min(1,haveD/needD):1, covC:needC?Math.min(1,haveC/needC):1, J, K };
+    covD:needD?Math.min(1,haveD/needD):1, covC:needC?Math.min(1,haveC/needC):1, J, K,
+    payUnknown, maxPay: payUnknown ? Math.max(0, haveC-c.treat-c.income)/k : null };
 }
 /* ---- end compute ---- */
 
@@ -1435,12 +1464,24 @@ function assumptionTable(R){
     ["ค่าเรียนลูก (ถ้าไม่ได้ระบุ)",fmt(A.edu)+" บาท/คน/ปี","ค่าเฉลี่ยจากผลสำรวจ"+ref("survey")],
     ["อัตราคิดลด (หักเงินเฟ้อ)",(A.i*100).toFixed(2)+"%","พันธบัตร 10 ปี 2.037% หักเงินเฟ้อคาดการณ์ 1.3%"+ref("bond","infl")],
     ["ค่างานศพ",fmt(A.final_exp)+" บาท","กรณีศึกษาค่าใช้จ่ายงานศพ 50,000–150,000"+ref("funeral")],
-    ["ประกันสังคม ค่าทำศพ",fmt(A.sso_death)+" บาท","สิทธิกรณีเสียชีวิต"+ref("death")],
+    ["ประกันสังคม ค่าทำศพ",fmt(A.sso_death)+" บาท","สิทธิกรณีเสียชีวิต"+ref("death")+" · ยังไม่รวมเงินสงเคราะห์กรณีตาย (ค่าจ้างเฉลี่ย 2–6 เดือน ตามระยะเวลาที่ส่งเงินสมทบ) เพราะไม่ได้ถามว่าส่งมากี่ปี ตัวเลขนี้จึงประเมินสิ่งที่มีต่ำกว่าจริงเล็กน้อย"],
     ["ประกันสังคม เงินทดแทนตอนป่วย",fmt(A.sso_sick)+" บาท/เดือน","50% ของค่าจ้าง เพดาน 17,500 · นับสูงสุด 6 เดือน (180 วัน/ปี)"+ref("sick","wage","sickdays")],
-    ["ค่ารักษาโรคร้ายแรง",fmt(A.T_ci)+" บาท","สมมติฐานของทีม ช่วงทดสอบ 0.5–1.5 ล้าน (รอหลักฐานเพิ่ม)"],
+    ["ค่ารักษาโรคร้ายแรง",fmt(A.T_ci)+" บาท","ทีมกำหนดจากคำตอบในผลสำรวจและการวิเคราะห์ของทีม"+ref("survey")+" · ค่าจริงขึ้นกับโรคและโรงพยาบาล"],
+    ["ค่าผ่อนหนี้ ถ้าไม่ทราบยอด","ไม่เดา","คำนวณกลับว่ารองรับค่างวดได้สูงสุดเดือนละเท่าไร = (สิ่งที่มี − ค่ารักษา − ค่าใช้จ่ายบ้านและพ่อแม่ช่วงหยุดงาน) ÷ "+A.k_months+" เดือน"],
     ["หยุดงานเพราะป่วย",A.k_months+" เดือน","สมมติฐานของทีม 6–12 เดือน"],
   ];
+  const team=[
+    ["ผลกระทบ \"หนัก\" ใน Risk Matrix","≥ รายได้ 1 ปี","ความเสียหายรวมถ้าเกิดเหตุ เทียบกับรายได้ทั้งปีของคุณ"],
+    ["โอกาสเกิด ใน Risk Matrix","ตามประเภทเหตุการณ์","จัดตามหลักบริหารความเสี่ยงสำหรับวัย 30–45 ปี เช่น เจ็บป่วยเล็กน้อยเกิดบ่อย เสียชีวิตเกิดน้อย ไม่ใช่ความน่าจะเป็นเฉพาะตัวคุณ"],
+    ["เงินสำรองฉุกเฉิน","ค่าใช้จ่ายบ้าน 3 เดือน","ใช้เป็นเป้าขั้นต่ำก่อนจ่ายเบี้ยประกัน"],
+    ["พึ่งประกันบริษัทมากเกินไป","≥ 40% ของสิ่งที่มี","ส่วนที่มาจากประกันกลุ่ม ซึ่งหายไปเมื่อออกจากงาน"],
+    ["ภาระรายจ่ายสูง","≥ 70% ของรายได้","รายได้ที่ไปกับคนในบ้าน ลูก พ่อแม่ และค่าผ่อนหนี้"],
+    ["ประกันชีวิตส่วนตัวน้อย","< 10% ของที่ควรมี","เทียบกับเงินที่ครอบครัวต้องใช้กรณีเสียชีวิต"],
+    ["ลำดับสิ่งที่ควรทำ","กฎ 4 ข้อตามลำดับ","มีคนพึ่งพิงและยังขาดก่อน → ไม่เสียเงินก่อน → เงินสำรองของตัวเองก่อนโอนความเสี่ยง → ขาดมากเมื่อเทียบรายได้ก่อน · ไม่ใช้คะแนนถ่วงน้ำหนัก"],
+  ];
   return `<table class="asm">${rows.map(r=>`<tr><td>${r[0]}<br><small>${r[2]}</small></td><td>${r[1]}</td></tr>`).join("")}</table>
+  <h4 class="asm-h">เกณฑ์ที่ทีมกำหนด</h4><p class="asm-p">ใช้แยกระดับและจัดลำดับเท่านั้น ไม่ได้เปลี่ยนตัวเลขเงินที่ขาด เป็นการตัดสินใจของทีม ไม่ใช่สถิติ ปรับได้ถ้ามีหลักฐานที่ดีกว่า</p>
+  <table class="asm">${team.map(r=>`<tr><td>${r[0]}<br><small>${r[2]}</small></td><td>${r[1]}</td></tr>`).join("")}</table>
   <p class="sub" style="font-size:12.5px;margin-top:10px">วิธีคิด: เงินที่ขาด = เงินที่ต้องใช้ − สิ่งที่มีอยู่ (ถ้ามีมากกว่าที่ต้องใช้ นับเป็น 0) · เงินที่ต้องจ่ายในอนาคต คิดกลับเป็นมูลค่าเงินวันนี้ · ข้อที่ตอบเป็นช่วง ใช้ค่ากึ่งกลางของช่วง</p>`;
 }
 
@@ -1543,7 +1584,15 @@ const WHY={kids:"จำนวนลูกบอกว่าต้องเตร
 const SECTIONS = ["ครอบครัว","รายได้และหนี้","ความคุ้มครองที่มี","ทบทวน","รายงาน"];
 
 /* ---------- routing ---------- */
+/* ตัดคำตอบของข้อที่ถูกซ่อนแล้ว (เช่น เปลี่ยนลูก 2 → 1 คน หรือหนี้ → ไม่มี) ไม่ให้ค่าเก่าค้างในการคำนวณ · อายุลูกคนโตต้องไม่น้อยกว่าคนเล็ก */
+function pruneAns(){
+  let changed=true;
+  while(changed){ changed=false; const vis=new Set(allVisible().map(x=>x.q.k));
+    for(const k of Object.keys(S.ans)) if(!vis.has(k)){ delete S.ans[k]; delete S.custom[k]; S.unsure.delete(k); changed=true; } }
+  if((S.ans.kids||0)>1 && S.ans.old!=null && S.ans.young!=null && S.ans.old<S.ans.young){ const t=S.ans.old; S.ans.old=S.ans.young; S.ans.young=t; }
+}
 function go(view){
+  if(view==="review"||view==="result") pruneAns();
   S.phase=view;
   if(view==="home"){ document.body.dataset.mode="landing"; window.scrollTo(0,0); onScroll(); return; }
   document.body.dataset.mode="flow"; render(); window.scrollTo(0,0);
@@ -1587,7 +1636,7 @@ function renderStep(){
   const L=allVisible();
   if(S.qi>=L.length){ go("review"); return; }
   const {q,si}=L[S.qi], st=STEPS[si];
-  if(q.type==="num" && S.ans[q.k]==null) S.ans[q.k]=q.def;
+  if(q.type==="num" && S.ans[q.k]==null) S.ans[q.k]= q.k==="old" ? Math.max(q.def, S.ans.young||0) : q.def;
   const secL=L.filter(x=>x.si===si), secI=secL.findIndex(x=>x.q.k===q.k);
   let body;
   if(q.type==="num"){
@@ -1673,6 +1722,7 @@ function next(){
   clearTimeout(advT);
   const L=allVisible(), cur=L[S.qi];
   if(cur && !(cur.q.k in S.ans)){ const m=document.getElementById("miss"); if(m) m.textContent="เลือกคำตอบก่อนไปต่อ ถ้าไม่แน่ใจ เลือกตัวเลือกเส้นประได้"; return; }
+  if(cur && cur.q.k==="old" && S.ans.old<(S.ans.young||0)){ const m=document.getElementById("miss"); if(m) m.textContent=`อายุลูกคนโตต้องไม่น้อยกว่าลูกคนเล็ก (${S.ans.young} ปี)`; return; }
   S.dir=1;
   if(S.fromReview){
     const L2=allVisible(), miss=L2.findIndex(x=>!(x.q.k in S.ans));
@@ -1714,7 +1764,7 @@ function renderReview(){
   app.innerHTML=`<section class="rv-wrap">
     <span class="eyebrow">04 — ทบทวน</span>
     <h1 class="q-title" style="margin-top:22px">ตรวจคำตอบอีกครั้ง ก่อนดูรายงาน</h1>
-    <p class="q-hint"><span>แก้ข้อไหนก็ได้ ตัวเลขในรายงานจะคำนวณจากคำตอบชุดนี้${S.unsure.size?` · มี ${S.unsure.size} ข้อที่ใช้ค่ากลางจากผลสำรวจ`:""}</span></p>
+    <p class="q-hint"><span>แก้ข้อไหนก็ได้ ตัวเลขในรายงานจะคำนวณจากคำตอบชุดนี้${S.unsure.size?` · มี ${S.unsure.size} ข้อที่ตอบ “ไม่แน่ใจ” ระบบใช้ค่าแทน`:""}</span></p>
     ${STEPS.map((st,si)=>`<div class="rv-sec"><h3><span>${String(si+1).padStart(2,"0")}</span>${st.title}</h3><dl style="margin:0">
       ${L.filter(x=>x.si===si).map(x=>`<div class="rv-row" style="--i:${n++}"><dt>${SHORT[x.q.k]}</dt><dd>${ansLabel(x.q)}</dd><button class="link-btn" onclick="editQ('${x.q.k}')">${ICON.pencil} แก้ไข</button></div>`).join("")}
     </dl></div>`).join("")}
@@ -1727,6 +1777,51 @@ function renderReview(){
 
 /* ---------- report ---------- */
 function statusOf(cov){ return cov>=1?["เพียงพอ","ok"]:cov>=0.6?["ใกล้ถึงเป้า","mid"]:["ยังขาดอีกมาก","low"]; }
+const UNS_SRC={
+  eduYear:["ค่าเรียนเฉลี่ยจากผลสำรวจ", x=>fmt(A.edu)+" บาท/คน/ปี"],
+  parent:["ค่ากลางของผู้ตอบแบบสำรวจ", x=>fmt(x.parent)+" บาท/เดือน"],
+  income:["ค่ากลางของผู้ตอบแบบสำรวจ", x=>fmt(x.income)+" บาท/เดือน"],
+  hh:["ค่ากลางของผู้ตอบแบบสำรวจ", x=>fmt(x.hh)+" บาท/เดือน"],
+  debtHome:["ค่ากลางของผู้ตอบแบบสำรวจ", x=>fmt(x.debtHome)+" บาท"],
+  mrta:["นับว่าปิดหนี้บ้านได้ครึ่งหนึ่ง", x=>fmt((x.debtHome||0)*0.5)+" บาท"],
+  debtOther:["ค่ากลางของผู้ตอบแบบสำรวจ", x=>fmt(x.debtOther)+" บาท"],
+  debtPay:["ไม่เดา · ดูค่างวดสูงสุดที่รองรับได้ในการ์ดป่วยหนัก", x=>"ไม่นับ"],
+  savings:["ค่ากลางของผู้ตอบแบบสำรวจ", x=>fmt(x.savings)+" บาท"],
+  pvd:["ค่ากลางของคนที่ระบุยอดในแบบสำรวจ", x=>fmt(x.pvd)+" บาท"],
+  ownLife:["ค่ากลางของคนที่ระบุทุนในแบบสำรวจ", x=>fmt(x.ownLife)+" บาท"],
+  groupLife:["ค่ากลางของคนที่ระบุทุนในแบบสำรวจ", x=>fmt(x.groupLife)+" บาท"],
+  groupHealth:["ค่ากลางของคนที่ระบุวงเงินในแบบสำรวจ", x=>fmt(x.groupHealth)+" บาท/ปี"],
+  ownHealth:["ค่ากลางของคนที่ระบุวงเงินในแบบสำรวจ", x=>fmt(x.ownHealth)+" บาท/ปี"],
+  ci:["ค่ากลางของคนที่ระบุวงเงินในแบบสำรวจ", x=>fmt(x.ci)+" บาท"]
+};
+function unsList(){
+  const x=S.ans; return [...S.unsure].filter(k=>UNS_SRC[k] && (k in x)).map(k=>({k,label:SHORT[k]||k,val:UNS_SRC[k][1](x),src:UNS_SRC[k][0]}));
+}
+function unsNote(){
+  const L=unsList(); if(!L.length) return "";
+  return `<details class="rep-note uns"><summary>${ICON.info}<span>${L.length} ข้อที่ตอบ “ไม่แน่ใจ” ระบบใช้ค่าแทน ตัวเลขจริงอาจต่างจากนี้ · <u>ดูว่าใช้ค่าอะไร</u></span></summary>
+    <table class="uns-t">${L.map(u=>`<tr><th>${u.label}</th><td><b>${u.val}</b><small>${u.src}</small></td></tr>`).join("")}</table>
+    <p>ถ้ารู้ตัวเลขจริง แก้คำตอบแล้วเลือกช่วงที่ตรงกว่า ผลจะแม่นขึ้น <button type="button" class="calc-b" onclick="go('review')">แก้คำตอบ ${ICON.right}</button></p></details>`;
+}
+function payNote(R,short){
+  if(!R.payUnknown) return "";
+  const k=A.k_months, raw=R.haveC-R.c.treat-R.c.income, v=fmt(R.maxPay);
+  if(short) return `ยังไม่รวมค่าผ่อนหนี้ · ค่างวดสูงสุดที่รองรับได้ ${v} บาท/เดือน`;
+  return `<span class="pay-top">ค่างวดสูงสุดที่รองรับได้ช่วงหยุดงาน<b>${v} <small>บาท/เดือน</small></b></span>`
+   + `คุณไม่ได้ระบุยอดผ่อนหนี้ ตัวเลขเงินที่ขาดด้านบนจึงยังไม่รวมค่าผ่อน · `
+   + (R.maxPay>0
+     ? `ถ้าผ่อนจริงมากกว่า ${v} บาท/เดือน ส่วนที่เกินคูณ ${k} เดือนจะกลายเป็นเงินที่ขาด`
+     : `เงินไม่พอตั้งแต่ยังไม่จ่ายค่างวด ค่างวดทุกบาทจะเพิ่มเงินที่ขาด เช่น ผ่อน 10,000 บาท/เดือน จะขาดเพิ่ม ${fmt(10000*k)} บาท`)
+   + `<small class="pay-f">หมายเหตุ: ค่างวดสูงสุด = (สิ่งที่มีอยู่ − ค่ารักษา − ค่าใช้จ่ายบ้านและพ่อแม่ช่วงหยุดงาน) ÷ จำนวนเดือนที่หยุดงาน = (${fmt(R.haveC)} − ${fmt(R.c.treat)} − ${fmt(R.c.income)}) ÷ ${k}${raw<0?" ได้ค่าติดลบ จึงนับเป็น 0":""}</small>`;
+}
+function calcLine(parts,NL,haveT,needT){
+  const L=NL.filter(([k])=>parts[k]>0).map(([k,l])=>`${l} ${fmtM(parts[k])}`);
+  return `<b>ควรมี</b> = ${L.join(" + ")||"0"} · <b>ขาด</b> = ควรมี ${fmtM(needT)} − มีอยู่ ${fmtM(haveT)}`;
+}
+function showCalc(id){
+  setRTab(2); const d=document.getElementById(id); if(!d) return;
+  d.open=true; requestAnimationFrame(()=>d.scrollIntoView({behavior:"smooth",block:"start"}));
+}
 function caseCard(o){
   const pct=Math.round(o.cov*100), [st,cls]=statusOf(o.cov), gap=Math.max(0,o.need-o.have);
   return `<article class="case gf ${cls} rv">
@@ -1742,7 +1837,7 @@ function caseCard(o){
       <div><dt>มีอยู่</dt><dd class="num">${fmt(o.have)}<small> บาท</small></dd></div>
       <div><dt>ควรมี</dt><dd class="num">${fmt(o.need)}<small> บาท</small></dd></div>
     </dl>
-    <p class="say">${o.say}</p>
+    <p class="say">${o.say}</p>${o.calc?`<div class="calc-l"><span>${o.calc}</span><button type="button" class="calc-b" onclick="showCalc('${o.cid}')">ดูวิธีคำนวณทีละบรรทัด ${ICON.right}</button></div>`:""}${o.note?`<p class="say pay-n">${ICON.info}<span>${o.note}</span></p>`:""}
   </article>`;
 }
 function biggest(parts,NL){ let best=null; NL.forEach(([k,l])=>{ if(!best||parts[k]>best[1]) best=[l,parts[k]]; }); return best; }
@@ -1779,8 +1874,9 @@ function planShort(R){
 function careFlow(x){
   const N=x.kids||0, share=x.share ?? A.r_default;
   const edu = N>0 ? ((x.eduYear!=null?x.eduYear:A.edu*N)/12) : 0;
-  const pay = x.debtPay!=null ? x.debtPay : ((x.debtHome||0)+(x.debtOther||0))*A.debt_rate;
-  return { home:(x.hh||0)*share, kids:edu, parent:x.parent||0, debt:pay, share, N };
+  const pay = x.debtPay!=null ? x.debtPay : 0;
+  const payUnknown = ((x.debtHome||0)+(x.debtOther||0))>0 && x.debtPay==null;
+  return { home:(x.hh||0)*share, kids:edu, parent:x.parent||0, debt:pay, payUnknown, share, N };
 }
 function runway(x,R){
   const f=careFlow(x), care=f.home+f.kids+f.parent;
@@ -1801,12 +1897,12 @@ function famBlock(R){
   if(f.N>0) cards.push(["ลูก "+f.N+" คน", `ต้องพึ่งคุณอีก <b>${R.J} ปี</b> จนคนเล็กอายุ ${A.grad_age}`, `ค่าเรียนเดือนละ ${fmt(f.kids)}`, R.d.education]);
   if(f.N>0 && f.home>0) cards.push(["คนในบ้าน", `ค่าใช้จ่ายส่วนของคุณ (${Math.round(f.share*100)}% ของบ้าน)`, `เดือนละ ${fmt(f.home)} · นับ ${R.J} ปี`, R.d.household]);
   if(f.parent>0) cards.push(["พ่อแม่", `ส่งให้ทุกเดือน นับต่อ <b>${A.parent_years} ปี</b>`, `เดือนละ ${fmt(f.parent)}`, R.d.parent]);
-  if(R.d.debt>0) cards.push(["หนี้ที่ครอบครัวต้องรับต่อ", (R.dh.mrta?`ประกันผูกหนี้บ้านช่วยปิดได้ ${fmtM(R.dh.mrta)}`:"ไม่มีประกันผูกหนี้"), `ผ่อนเดือนละ ${fmt(f.debt)}`, R.d.debt]);
+  if(R.d.debt>0) cards.push(["หนี้ที่ครอบครัวต้องรับต่อ", (R.dh.mrta?`ประกันผูกหนี้บ้านช่วยปิดได้ ${fmtM(R.dh.mrta)}`:"ไม่มีประกันผูกหนี้"), (f.payUnknown?"ไม่ได้ระบุยอดผ่อนต่อเดือน":`ผ่อนเดือนละ ${fmt(f.debt)}`), R.d.debt]);
   const cardH = cards.length? cards.map(c=>`<article class="fam-c"><h4>${c[0]}</h4><p>${c[1]}</p><p class="m">${c[2]}</p><div class="fam-n"><span>เงินที่ควรเตรียมไว้</span><b class="num">${fmtM(c[3])}</b><small>${p(c[3])}% ของทั้งหมด</small></div></article>`).join("")
     : `<p class="fam-none">ตอนนี้ไม่มีใครพึ่งรายได้ของคุณตามคำตอบ กรณีป่วยหนักจึงสำคัญกว่ากรณีเสียชีวิต</p>`;
   const short = isFinite(rw.months) && rw.need>0 && rw.months/12 < rw.need;
   const rwH = rw.care>0 ? `<div class="fam-rw ${short?"bad":"ok"}"><span>ถ้าวันนี้คุณไม่อยู่ เงินที่มีทั้งหมด (หลังปิดหนี้และค่าทำศพ) ดูแลครอบครัวได้ประมาณ</span><b class="num">${rw.left<=0?"ไม่พอแม้แต่ปิดหนี้":ymTxt(rw.months)}</b>${rw.need?`<span>จากที่ต้องดูแลอีก <b>${Math.round(rw.need)} ปี</b></span>`:""}<small>ประมาณแบบง่าย ไม่คิดเงินเฟ้อและดอกเบี้ย</small></div>`:"";
-  return `<section class="rsec rv"><div class="rsec-h"><span class="eyebrow">ครอบครัว</span><h2>รายได้ของคุณกำลังดูแลใคร</h2><p>ทุกเดือน <b>${pct}%</b> ของรายได้ (${fmt(tot)} จาก ${fmt(inc)} บาท) ไปดูแลคนอื่นหรือผ่อนหนี้</p></div>
+  return `<section class="rsec rv"><div class="rsec-h"><span class="eyebrow">ครอบครัว</span><h2>รายได้ของคุณกำลังดูแลใคร</h2><p>ทุกเดือน <b>${pct}%</b> ของรายได้ (${fmt(tot)} จาก ${fmt(inc)} บาท) ไปดูแลคนอื่นหรือผ่อนหนี้${f.payUnknown?" (ยังไม่รวมค่าผ่อนหนี้ เพราะไม่ได้ระบุยอด)":""}</p></div>
     <div>${bar}${rwH}<div class="fam-cards">${cardH}</div></div></section>`;
 }
 function covMap(R){
@@ -1853,55 +1949,81 @@ function budUpd(R){
   if(R.gapD>0) rows.push(["ถ้าเก็บเองจนปิดช่องว่างเสียชีวิต",yrs(R.gapD)]);
   document.getElementById("budo").innerHTML=rows.map(r=>`<div><span>${r[0]}</span><b class="num">${r[1]}</b></div>`).join("");
 }
+/* ---------- shared prioritization: 4 sequential (lexicographic) rules, no weights ----------
+   R1 risk with a gap AND dependents first · R2 free before paid · R3 emergency fund (self-funded) before transfer · R4 larger gap ÷ 1 year of income first
+   dependents = has children or sends money to parents (from answers) · urgency = dependents + no personal cover that stays with you (group cover excluded) */
+function riskSet(R){
+  const x=S.ans, yi=(x.income||0)*12||1, dep=(x.kids||0)>0||(x.parent||0)>0;
+  const gh=Math.min(x.groupHealth||0,A.T_ci), grp=(x.groupLife||0)+gh, emerg=(x.hh||0)*3, eg=Math.max(0,emerg-(x.savings||0));
+  const rk={
+    D:{name:"เสียชีวิต",gap:R.gapD,urgent:dep&&R.gapD>0&&!(x.ownLife>0)},
+    C:{name:"ป่วยหนัก",gap:R.gapC,urgent:dep&&R.gapC>0&&!((x.ownHealth||0)+(x.ci||0)>0)},
+    E:{name:"ค่าใช้จ่ายฉุกเฉิน",gap:eg,urgent:false},
+    J:{name:"ออกจากงาน",gap:grp,urgent:false},
+    L:{name:"ภาระรายจ่าย",gap:0,urgent:false}
+  };
+  for(const k in rk){ const r=rk[k]; r.dep=dep; r.ratio=r.gap/yi; r.k1=(r.gap>0&&dep)?0:1; }
+  return {rk,yi,dep,emerg,eg,grp};
+}
+function rankKey(it){ return [it.k1, it.free?0:1, it.rkey==="E"?0:(it.kind==="transfer"?2:1), -it.ratio]; }
+function lexSort(a,b){ const A1=rankKey(a),B1=rankKey(b); for(let i=0;i<A1.length;i++){ if(A1[i]!==B1[i]) return A1[i]-B1[i]; } return 0; }
+function rankReason(it){
+  const p=[];
+  p.push(it.k1===0?"มีคนพึ่งพิงและยังขาด":(it.risk.gap>0?"ยังขาด แต่ไม่มีคนพึ่งพิง":"ส่วนนี้ไม่ขาด"));
+  p.push(it.free?"ไม่เสียเงิน":(it.kind==="self"?"ใช้เงินตัวเอง ก่อนโอนความเสี่ยง":"โอนความเสี่ยง"));
+  if(it.risk.gap>0) p.push(`ขาด ${it.ratio>=1?it.ratio.toFixed(1)+" ปี":Math.max(1,Math.round(it.ratio*12))+" เดือน"}ของรายได้`);
+  return p.join(" · ");
+}
+function rankPlan(R){
+  const x=S.ans, {rk,yi,emerg,eg,grp}=riskSet(R), items=[];
+  const add=(rkey,free,kind,title,desc,helps,whyT)=>{ const r=rk[rkey]; items.push({risk:r,rkey,free,kind,k1:r.k1,ratio:r.ratio,title,desc,helps,whyT}); };
+  add("D",true,"free","จดสิ่งที่มีไว้ที่เดียว แล้วบอกคนในบ้าน","กรมธรรม์ เงินออม PVD อยู่ที่ไหน ใครเป็นผู้รับผลประโยชน์","ครอบครัวเคลมได้ไม่ตกหล่น");
+  add("C",true,"free","เช็กสิทธิ์ประกันสังคมของคุณ","ดูในแอป SSO Connect ว่าส่งเงินสมทบครบและมีสิทธิ์อะไร","ไม่พลาดสิทธิ์ที่มีอยู่แล้ว");
+  if(grp>0) add("J",true,"free","ถามฝ่ายบุคคลเรื่องประกันกลุ่ม","คุ้มครองเท่าไร และถ้าลาออกแปลงเป็นกรมธรรม์ส่วนตัวได้ไหม","รู้ว่าถ้าออกจากงานจะเหลืออะไร");
+  else add("C",true,"free","ถามฝ่ายบุคคลว่ามีสวัสดิการอะไร","บางบริษัทมีประกันกลุ่มที่คุณยังไม่รู้","ไม่ซื้อซ้ำกับสิ่งที่มีอยู่");
+  if(eg>0) add("E",false,"self","เริ่มเก็บเงินสำรองฉุกเฉิน",`มี ${fmt(x.savings||0)} จากเป้า ${fmt(emerg)} บาท (ค่าใช้จ่ายบ้าน 3 เดือน) · ลองใส่งบในแท็บ "ลองปรับแผน"`,"มีเงินรองรับก่อนเคลมได้","มีเงินสำรองฉุกเฉินก่อน");
+  if(R.gapC>0){ const hi=R.needC>=yi; add("C",false,hi?"transfer":"self","ปิดช่องว่างกรณีป่วยหนัก",`ยังขาด ${fmt(R.gapC)} บาท · `+(hi?"ประเภทที่ตรง: ประกันสุขภาพ + โรคร้ายแรงแบบเงินก้อน":"ขาดไม่มากเมื่อเทียบกับรายได้ เก็บเงินสำรองเพิ่มได้"),"ลดภาระค่ารักษาและรายได้ที่หายไป","ปิดช่องว่างกรณีป่วยหนัก"); }
+  if(R.gapD>0){ const hi=R.needD>=yi; add("D",false,hi?"transfer":"self","ปิดช่องว่างกรณีเสียชีวิต",`ยังขาด ${fmt(R.gapD)} บาท · `+(hi?`ประเภทที่ตรง: ประกันชีวิตแบบเน้นความคุ้มครอง${R.J>0?` ~${R.J} ปี`:""}`:"ขาดไม่มากเมื่อเทียบกับรายได้ เก็บเงินออมเพิ่มได้"),"คนที่พึ่งคุณมีเงินใช้ต่อ","ปิดช่องว่างกรณีเสียชีวิต"); }
+  items.sort(lexSort);
+  items.forEach((it,i)=>{ it.rank=i+1; it.stage=it.free?0:(it.kind==="self"?1:2); });
+  return items;
+}
+const STAGE_LBL=[["วันนี้","ไม่เสียเงิน"],["เดือนนี้","เริ่มจากงบที่มี"],["เมื่อพร้อม","ปิดช่องว่าง"]];
 function roadmap(R){
-  const x=S.ans, emerg=(x.hh||0)*3, grp=(x.groupLife||0)+(x.groupHealth||0)>0;
   const full=(priorities(R).match(/<li>.*?<\/li>/g)||[]).map(s=>s.replace(/^<li><b>(.*?)<\/b><span>/,"$1|").replace(/<\/span><\/li>$/,""));
-  const why=t=>{ const f=full.find(s=>s.startsWith(t+"|")); return f?`<details class="more"><summary>ดูเหตุผล ${ICON.down}</summary><p>${f.split("|")[1]}</p></details>`:""; };
-  const st=[
-   ["วันนี้","ไม่เสียเงิน",[
-     [grp?"ถามฝ่ายบุคคลเรื่องประกันกลุ่ม":"ถามฝ่ายบุคคลว่ามีสวัสดิการอะไร", grp?"คุ้มครองเท่าไร และถ้าลาออกแปลงเป็นกรมธรรม์ส่วนตัวได้ไหม":"บางบริษัทมีประกันกลุ่มที่คุณยังไม่รู้", "รู้ว่าถ้าออกจากงานจะเหลืออะไร"],
-     ["เช็กสิทธิ์ประกันสังคมของคุณ","ดูในแอป SSO Connect ว่าส่งเงินสมทบครบและมีสิทธิ์อะไร","ไม่พลาดสิทธิ์ที่มีอยู่แล้ว"],
-     ["จดสิ่งที่มีไว้ที่เดียว แล้วบอกคนในบ้าน","กรมธรรม์ เงินออม PVD อยู่ที่ไหน ใครเป็นผู้รับผลประโยชน์","ครอบครัวเคลมได้ไม่ตกหล่น"],
-   ]],
-   ["เดือนนี้","เริ่มจากงบที่มี",[
-     ...(x.savings||0)<emerg?[["เริ่มเก็บเงินสำรองฉุกเฉิน",`มี ${fmt(x.savings||0)} จากเป้า ${fmt(emerg)} บาท (ค่าใช้จ่ายบ้าน 3 เดือน) · ลองใส่งบในแท็บ "ลองปรับแผน"`,"มีเงินรองรับก่อนเคลมได้"+why("มีเงินสำรองฉุกเฉินก่อน")]]:[["เงินสำรองฉุกเฉินครบแล้ว","รักษาไว้ ไม่ดึงไปใช้เรื่องอื่น","ด่านแรกพร้อมแล้ว"]],
-   ]],
-   ["เมื่อพร้อม","ปิดช่องว่าง",[
-     ...R.gapC>0?[["ปิดช่องว่างกรณีป่วยหนัก",`ยังขาด ${fmt(R.gapC)} บาท · ประเภทที่ตรง: ประกันสุขภาพ + โรคร้ายแรงแบบเงินก้อน`,"ลดภาระค่ารักษาและรายได้ที่หายไป"+why("ปิดช่องว่างกรณีป่วยหนัก")]]:[],
-     ...R.gapD>0?[["ปิดช่องว่างกรณีเสียชีวิต",`ยังขาด ${fmt(R.gapD)} บาท · ประเภทที่ตรง: ประกันชีวิตแบบเน้นความคุ้มครอง${R.J>0?` ~${R.J} ปี`:""}`,"คนที่พึ่งคุณมีเงินใช้ต่อ"+why("ปิดช่องว่างกรณีเสียชีวิต")]]:[],
-     ["ทบทวนทุกปี","เช็กใหม่เมื่อมีลูก ซื้อบ้าน หรือเปลี่ยนงาน","ตัวเลขไม่ล้าสมัย"],
-   ]],
-  ];
-  return `<div class="road">${st.map((s,i)=>`<div class="rd-st"><div class="rd-h"><i>${i+1}</i><b>${s[0]}</b><span>${s[1]}</span></div><ul>${s[2].map(it=>`<li><b>${it[0]}</b><span>${it[1]}</span><em>ช่วยให้: ${it[2]}</em></li>`).join("")}</ul></div>`).join("")}</div>
+  const why=t=>{ if(!t) return ""; const f=full.find(s=>s.startsWith(t+"|")); return f?`<details class="more"><summary>ดูเหตุผล ${ICON.down}</summary><p>${f.split("|")[1]}</p></details>`:""; };
+  const items=rankPlan(R), runs=[];
+  items.forEach(it=>{ const last=runs[runs.length-1]; if(last&&last.stage===it.stage) last.items.push(it); else runs.push({stage:it.stage,items:[it]}); });
+  return `<div class="road">${runs.map((s,i)=>`<div class="rd-st"><div class="rd-h"><i>${i+1}</i><b>${STAGE_LBL[s.stage][0]}</b><span>${STAGE_LBL[s.stage][1]}</span></div><ul>${s.items.map(it=>`<li><b><span class="rd-n">อันดับ ${it.rank}</span>${it.title}${it.risk.urgent&&!it.free?` <span class="rd-u">เร่งด่วน</span>`:""}</b><span>${it.desc}</span><em>ช่วยให้: ${it.helps}</em><small class="rd-r">เหตุผลของลำดับ: ${rankReason(it)}</small>${why(it.whyT)}</li>`).join("")}</ul></div>`).join("")}</div>
+  <p class="disc-small">ลำดับใช้กฎ 4 ข้อตามลำดับ ไม่ใช้คะแนนถ่วงน้ำหนัก: (1) ความเสี่ยงที่ยังขาดและมีคนพึ่งพิงก่อน (2) สิ่งที่ไม่เสียเงินก่อน (3) เงินสำรองของตัวเองก่อนโอนความเสี่ยง (4) ส่วนที่ขาดมากเมื่อเทียบกับรายได้ 1 ปีก่อน · มีคนพึ่งพิง = มีลูกหรือส่งเงินพ่อแม่ · เร่งด่วน = มีคนพึ่งพิงและยังไม่มีความคุ้มครองที่ซื้อเอง (ไม่นับประกันกลุ่ม) · ทบทวนแผนทุกปี หรือเมื่อมีลูก ซื้อบ้าน เปลี่ยนงาน</p>
   <details class="acc"><summary>ก่อนซื้อประกันใด ๆ ควรรู้และควรถาม ${ICON.down}</summary><div class="rd-know">
    <p>• ส่วนใหญ่มี <b>ระยะรอคอย</b> 30–120 วันหลังเริ่มสัญญา ช่วงนี้เคลมบางโรคไม่ได้${ref("wait")} จึงไม่ควรรอจนป่วยแล้วค่อยหา<br>• เบี้ยและการรับประกันขึ้นกับอายุและสุขภาพ ยิ่งช้า ยิ่งอาจแพงขึ้นหรือมีข้อยกเว้นเพิ่ม</p>
-   <p><b>คำถามที่ควรถามตัวแทน/นายหน้า</b></p><ul><li>ระยะรอคอยกี่วัน และมีโรคที่ไม่คุ้มครองอะไรบ้าง</li><li>ต่ออายุได้ถึงอายุเท่าไร เบี้ยขึ้นตามอายุไหม</li><li>ต้องสำรองจ่ายก่อนหรือเคลมตรงกับโรงพยาบาลได้</li><li>ถ้าหยุดจ่ายเบี้ย ความคุ้มครองเป็นอย่างไร</li></ul>
+   <p><b>คำถามที่ควรถามตัวแทน/นายหน้าที่มีใบอนุญาต</b></p><ul><li>ระยะรอคอยกี่วัน และมีโรคที่ไม่คุ้มครองอะไรบ้าง</li><li>ต่ออายุได้ถึงอายุเท่าไร เบี้ยขึ้นตามอายุไหม</li><li>ต้องสำรองจ่ายก่อนหรือเคลมตรงกับโรงพยาบาลได้</li><li>ถ้าหยุดจ่ายเบี้ย ความคุ้มครองเป็นอย่างไร</li></ul>
   </div></details>`;
 }
-
-
 function gapWhy(R){
   const x=S.ans, T=A.T_ci, f=careFlow(x), inc=x.income||0, L=[];
   const hasHealth=(x.groupHealth||0)+(x.ownHealth||0)>0, gh=Math.min(x.groupHealth||0,T);
   const incNeed=R.c.income+R.c.debt, incHave=R.ch.sso+R.ch.ci+R.ch.savings;
   if(R.gapC>0 && hasHealth && incNeed>incHave)
-    L.push([incNeed-incHave,"ป่วยหนัก","มีประกันสุขภาพ แต่ไม่มีเงินทดแทนรายได้",`ประกันสุขภาพจ่ายค่ารักษา แต่ช่วงหยุดงาน ${A.k_months} เดือน บ้านยังต้องใช้ ${fmt(incNeed)} บาท ประกันสังคมจ่ายเงินทดแทนสูงสุดเดือนละ ${fmt(A.sso_sick)} บาท`,"ส่วนที่ยังขาด",fmt(incNeed-incHave),"income"]);
+    L.push([incNeed-incHave,"ป่วยหนัก","มีประกันสุขภาพ แต่ไม่มีเงินทดแทนรายได้",`ประกันสุขภาพจ่ายค่ารักษา แต่ช่วงหยุดงาน ${A.k_months} เดือน บ้านยังต้องใช้ ${fmt(incNeed)} บาท ประกันสังคมจ่ายเงินทดแทนสูงสุดเดือนละ ${fmt(A.sso_sick)} บาท${R.payUnknown?" (ยังไม่รวมค่าผ่อนหนี้)":""}`,"ส่วนที่ยังขาด",fmt(incNeed-incHave),"income","C"]);
   if(R.ch.health<T)
-    L.push([T-R.ch.health,"ป่วยหนัก",hasHealth?"วงเงินค่ารักษาไม่พอสำหรับโรคร้ายแรง":"ไม่มีประกันสุขภาพ",`ค่ารักษาป่วยหนักประมาณ ${fmtM(T)} บาท ${hasHealth?`วงเงินที่มีรวม ${fmtM(R.ch.health)} บาท`:"ตอนนี้ต้องจ่ายเองทั้งหมด"}`,"ส่วนที่ยังขาด",fmt(T-R.ch.health),"health"]);
+    L.push([T-R.ch.health,"ป่วยหนัก",hasHealth?"วงเงินค่ารักษาไม่พอสำหรับโรคร้ายแรง":"ไม่มีประกันสุขภาพ",`ค่ารักษาป่วยหนักประมาณ ${fmtM(T)} บาท ${hasHealth?`วงเงินที่มีรวม ${fmtM(R.ch.health)} บาท`:"ตอนนี้ต้องจ่ายเองทั้งหมด"}`,"ส่วนที่ยังขาด",fmt(T-R.ch.health),"health","C"]);
   const gD=R.haveD?(x.groupLife||0)/R.haveD:0, gC=R.haveC?gh/R.haveC:0, g=Math.max(gD,gC);
   if(g>=0.4)
-    L.push([(x.groupLife||0)+gh,gD>=gC?"เสียชีวิต":"ป่วยหนัก","พึ่งพาประกันบริษัทมากเกินไป",`${Math.round(g*100)}% ของสิ่งที่มีในกรณี${gD>=gC?"เสียชีวิต":"ป่วยหนัก"} มาจากประกันกลุ่มของบริษัท ซึ่งหายไปทันทีถ้าออกจากงาน`,"หายไปถ้าออกจากงาน",fmt((x.groupLife||0)+gh),"group"]);
+    L.push([(x.groupLife||0)+gh,gD>=gC?"เสียชีวิต":"ป่วยหนัก","พึ่งพาประกันบริษัทมากเกินไป",`${Math.round(g*100)}% ของสิ่งที่มีในกรณี${gD>=gC?"เสียชีวิต":"ป่วยหนัก"} มาจากประกันกลุ่มของบริษัท ซึ่งหายไปทันทีถ้าออกจากงาน`,"หายไปถ้าออกจากงาน",fmt((x.groupLife||0)+gh),"group","J"]);
   const emerg=(x.hh||0)*3, sav=x.savings||0;
   if(sav<emerg)
-    L.push([emerg-sav,"ทั้งสองกรณี","มีเงินออมจำกัด",`เงินออม ${fmt(sav)} บาท ใช้จ่ายบ้านได้ราว ${x.hh?(sav/x.hh).toFixed(1):0} เดือน ต่ำกว่า 3 เดือนที่ควรมีเป็นด่านแรก`,"ควรมีเพิ่มอีก",fmt(emerg-sav),"save"]);
+    L.push([emerg-sav,"ทั้งสองกรณี","มีเงินออมจำกัด",`เงินออม ${fmt(sav)} บาท ใช้จ่ายบ้านได้ราว ${x.hh?(sav/x.hh).toFixed(1):0} เดือน ต่ำกว่า 3 เดือนที่ควรมีเป็นด่านแรก`,"ควรมีเพิ่มอีก",fmt(emerg-sav),"save","E"]);
   const out=f.home+f.kids+f.parent+f.debt;
   if(inc && out/inc>=0.7)
-    L.push([1e12,"ทั้งสองกรณี","ภาระค่าใช้จ่ายสูง จนเพิ่มความคุ้มครองได้ยาก",`ทุกเดือน ${Math.round(out/inc*100)}% ของรายได้ไปที่ครอบครัวและหนี้ ที่เหลือต้องใช้ทั้งกับตัวเอง เงินออม และเบี้ยประกัน`,"เหลือต่อเดือน",fmt(Math.max(0,inc-out)),"load"]);
+    L.push([0,"ทั้งสองกรณี","ภาระค่าใช้จ่ายสูง จนเพิ่มความคุ้มครองได้ยาก",`ทุกเดือน ${Math.round(out/inc*100)}% ของรายได้ไปที่ครอบครัวและหนี้ ที่เหลือต้องใช้ทั้งกับตัวเอง เงินออม และเบี้ยประกัน`,"เหลือต่อเดือน",fmt(Math.max(0,inc-out)),"load","L"]);
   if(R.gapD>0 && (x.ownLife||0)<R.needD*0.1)
-    L.push([R.gapD,"เสียชีวิต","ประกันชีวิตส่วนตัวน้อยเมื่อเทียบกับภาระ",`ต้องดูแลครอบครัวรวม ${fmtM(R.needD)} บาท แต่ประกันชีวิตที่ซื้อเองมี ${fmtM(x.ownLife||0)} บาท`,"ส่วนที่ยังขาด",fmt(R.gapD),"life"]);
+    L.push([R.gapD,"เสียชีวิต","ประกันชีวิตส่วนตัวน้อยเมื่อเทียบกับภาระ",`ต้องดูแลครอบครัวรวม ${fmtM(R.needD)} บาท แต่ประกันชีวิตที่ซื้อเองมี ${fmtM(x.ownLife||0)} บาท`,"ส่วนที่ยังขาด",fmt(R.gapD),"life","D"]);
   if(R.d.debt>0 && !R.dh.mrta)
-    L.push([R.d.debt,"เสียชีวิต","หนี้ไม่มีประกันผูกไว้",`หนี้ ${fmtM(R.d.debt)} บาท จะตกเป็นภาระของครอบครัว`,"หนี้ที่ไม่มีประกัน",fmt(R.d.debt),"debt"]);
-  return L.sort((a,b)=>b[0]-a[0]).slice(0,5);
+    L.push([R.d.debt,"เสียชีวิต","หนี้ไม่มีประกันผูกไว้",`หนี้ ${fmtM(R.d.debt)} บาท จะตกเป็นภาระของครอบครัว`,"หนี้ที่ไม่มีประกัน",fmt(R.d.debt),"debt","D"]);
+  const {rk}=riskSet(R);
+  return L.map(r=>({r,k:rk[r[7]]})).sort((a,b)=>(a.k.k1-b.k.k1)||(b.k.ratio-a.k.ratio)||(b.r[0]-a.r[0])).map(o=>o.r).slice(0,5);
 }
 
 const GW_BG=(c1,c2,body)=>`<svg viewBox="0 0 320 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="gb${c1.slice(1)}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient></defs><rect width="320" height="140" fill="url(#gb${c1.slice(1)})"/><circle cx="268" cy="22" r="54" fill="#fff" opacity=".35"/><circle cx="40" cy="128" r="40" fill="#fff" opacity=".25"/><ellipse cx="160" cy="128" rx="120" ry="8" fill="#5a3a2a" opacity=".08"/>${body}</svg>`;
@@ -1937,23 +2059,70 @@ window.addEventListener("afterprint",()=>{ document.querySelectorAll("details[da
 function summarySheet(R){
   const x=S.ans, f=careFlow(x), inc=x.income||0, rw=runway(x,R), why=gapWhy(R);
   const date=new Date().toLocaleDateString("th-TH",{day:"numeric",month:"long",year:"numeric"});
-  const box=(t,gap,have,need,cov)=>`<div class="ps-box"><span class="ps-k">${t}</span><b class="ps-big">${gap?fmt(gap):"0"} <small>บาท</small></b><span class="ps-s">เงินที่ยังขาด</span><div class="ps-bar"><i style="width:${Math.round(cov*100)}%"></i></div><div class="ps-hn"><span>มีแล้ว ${fmt(have)}</span><span>ควรมี ${fmt(need)}</span></div><span class="ps-s">มีความคุ้มครอง ${Math.round(cov*100)}% ของที่ควรมี</span></div>`;
+  const box=(t,gap,have,need,cov,note)=>`<div class="ps-box"><span class="ps-k">${t}</span><b class="ps-big">${gap?fmt(gap):"0"} <small>บาท</small></b><span class="ps-s">เงินที่ยังขาด</span><div class="ps-bar"><i style="width:${Math.round(cov*100)}%"></i></div><div class="ps-hn"><span>มีแล้ว ${fmt(have)}</span><span>ควรมี ${fmt(need)}</span></div><span class="ps-s">มีความคุ้มครอง ${Math.round(cov*100)}% ของที่ควรมี</span>${note?`<span class="ps-s ps-n">${note}</span>`:""}</div>`;
   const care=[["คนในบ้าน",f.home],["ลูก (ค่าเรียน)",f.kids],["พ่อแม่",f.parent],["ผ่อนหนี้",f.debt]].filter(c=>c[1]>0);
   const tot=care.reduce((s,c)=>s+c[1],0);
   const emerg=(x.hh||0)*3, grp=(x.groupLife||0)+(x.groupHealth||0)>0;
-  const today=[grp?"ถามฝ่ายบุคคล: ประกันกลุ่มคุ้มครองเท่าไร และถ้าลาออกแปลงเป็นกรมธรรม์ส่วนตัวได้ไหม":"ถามฝ่ายบุคคลว่ามีสวัสดิการอะไรบ้าง","เช็กสิทธิ์ประกันสังคมในแอป SSO Connect","จดกรมธรรม์ เงินออม PVD และผู้รับผลประโยชน์ไว้ที่เดียว แล้วบอกคนในบ้าน"];
-  const month=[(x.savings||0)<emerg?`เริ่มเก็บเงินสำรองฉุกเฉิน ให้ถึง ${fmt(emerg)} บาท (ค่าใช้จ่ายบ้าน 3 เดือน)`:"รักษาเงินสำรองฉุกเฉินไว้ ไม่ดึงไปใช้เรื่องอื่น"];
-  const ready=[...(R.gapC>0?[`ปิดช่องว่างกรณีป่วยหนัก ${fmt(R.gapC)} บาท: ประกันสุขภาพ + โรคร้ายแรงแบบเงินก้อน`]:[]),...(R.gapD>0?[`ปิดช่องว่างกรณีเสียชีวิต ${fmt(R.gapD)} บาท: ประกันชีวิตแบบเน้นความคุ้มครอง${R.J>0?` ~${R.J} ปี`:""}`]:[]),"ทบทวนทุกปี หรือเมื่อมีลูก ซื้อบ้าน เปลี่ยนงาน"];
+  const plan=rankPlan(R), col=s=>plan.filter(p=>p.stage===s).map(p=>`${p.rank}. ${p.title}${p.stage?": "+p.desc.split(" · ")[0]:""}`);
+  const today=col(0), month=col(1).length?col(1):["เงินสำรองฉุกเฉินครบแล้ว รักษาไว้"], ready=[...col(2),"ทบทวนทุกปี หรือเมื่อมีลูก ซื้อบ้าน เปลี่ยนงาน"];
   const ol=(t,a)=>`<div class="ps-st"><b>${t}</b><ul>${a.map(s=>`<li>${s}</li>`).join("")}</ul></div>`;
   return `<div class="ps">
-   <header class="ps-h"><div><span class="ps-brand">Wangjai วางใจ</span><h1>สรุปความคุ้มครองของคุณ</h1></div><div class="ps-d">${date}<br>คำนวณในเครื่องคุณ ไม่มีการเก็บข้อมูล</div></header>
-   <section class="ps-sec"><div class="ps-two">${box("ถ้าคุณเสียชีวิต",R.gapD,R.haveD,R.needD,R.covD)}${box(`ถ้าป่วยหนัก หยุดงาน ${A.k_months} เดือน`,R.gapC,R.haveC,R.needC,R.covC)}</div></section>
+   <header class="ps-h"><div><span class="ps-brand">Wangjai วางใจ</span><h1>สรุปความคุ้มครองของคุณ</h1></div><div class="ps-d">${date}<br>ระบบประมวลผลข้อมูลบนอุปกรณ์ของคุณ โดยไม่มีการจัดเก็บหรือส่งข้อมูลไปยังเซิร์ฟเวอร์</div></header>
+   <section class="ps-sec"><div class="ps-two">${box("ถ้าคุณเสียชีวิต",R.gapD,R.haveD,R.needD,R.covD)}${box(`ถ้าป่วยหนัก หยุดงาน ${A.k_months} เดือน`,R.gapC,R.haveC,R.needC,R.covC,payNote(R,1))}</div></section>
    ${care.length?`<section class="ps-sec"><h2>รายได้ของคุณกำลังดูแลใคร</h2><p>ทุกเดือน <b>${inc?Math.round(tot/inc*100):0}%</b> ของรายได้ (${fmt(tot)} จาก ${fmt(inc)} บาท): ${care.map(c=>`${c[0]} ${fmt(c[1])}`).join(" · ")}</p>${rw.care>0?`<p class="ps-hl">ถ้าวันนี้คุณไม่อยู่ เงินที่มีดูแลครอบครัวได้ประมาณ <b>${rw.left<=0?"ไม่พอแม้แต่ปิดหนี้":ymTxt(rw.months)}</b>${rw.need?` จากที่ต้องดูแลอีก ${Math.round(rw.need)} ปี`:""}</p>`:""}</section>`:""}
    ${why.length?`<section class="ps-sec"><h2>ทำไมเงินส่วนนี้ยังขาด</h2><table class="ps-t">${why.map((r,i)=>`<tr><td class="n">${i+1}</td><td><b>${r[2]}</b><span>${r[1]}</span></td><td class="v">${r[4]}<br><b>${r[5]} บาท</b></td></tr>`).join("")}</table></section>`:""}
-   <section class="ps-sec"><h2>สิ่งที่ควรทำ</h2><div class="ps-road">${ol("1. วันนี้ (ไม่เสียเงิน)",today)}${ol("2. เดือนนี้",month)}${ol("3. เมื่อพร้อม",ready)}</div></section>
+   <section class="ps-sec"><h2>สิ่งที่ควรทำ</h2><div class="ps-road">${ol("วันนี้ (ไม่เสียเงิน)",today)}${ol("เดือนนี้",month)}${ol("เมื่อพร้อม",ready)}</div></section>
    <section class="ps-sec"><h2>คำถามที่ควรถามตัวแทนหรือนายหน้าที่มีใบอนุญาต</h2><ul class="ps-q"><li>ระยะรอคอยกี่วัน และมีโรคที่ไม่คุ้มครองอะไรบ้าง (ส่วนใหญ่ 30–120 วัน)</li><li>ต่ออายุได้ถึงอายุเท่าไร เบี้ยขึ้นตามอายุไหม</li><li>ต้องสำรองจ่ายก่อน หรือเคลมตรงกับโรงพยาบาลได้</li><li>ถ้าหยุดจ่ายเบี้ย ความคุ้มครองเป็นอย่างไร</li></ul></section>
+   ${unsList().length?`<div class="ps-f">ข้อที่ตอบ “ไม่แน่ใจ” ใช้ค่าแทน: ${unsList().map(u=>`${u.label} ${u.val}`).join(" · ")}</div>`:""}
    <div class="ps-f">สมมติฐานหลัก: ค่ารักษาป่วยหนัก ${fmt(A.T_ci)} บาท · หยุดงาน ${A.k_months} เดือน · ประกันสังคมจ่ายเงินทดแทนสูงสุดเดือนละ ${fmt(A.sso_sick)} บาท · ดูแลพ่อแม่ ${A.parent_years} ปี<br>รายงานนี้จัดทำเพื่อการศึกษา เป็นการประมาณจากคำตอบของคุณ ไม่ใช่คำแนะนำทางการเงิน หรือการเสนอขายประกันภัย · บอกเพียงประเภทความคุ้มครอง ไม่เสนอแบบประกันหรือบริษัทใด<br>จัดทำโดยทีมนิสิตกลุ่มที่ 14 · 101 Final Case Competition 2026 จุฬาลงกรณ์มหาวิทยาลัย</div>
   </div>`;
+}
+
+function riskMatrix(R){
+  const x=S.ans, mi=x.income||0, yi=mi*12||1, f=careFlow(x), out=f.home+f.kids+f.parent+f.debt;
+  const T=A.T_ci, gh=Math.min(x.groupHealth||0,T), grp=(x.groupLife||0)+gh;
+  const emerg=(x.hh||0)*3, sav=x.savings||0, hasH=(x.groupHealth||0)+(x.ownHealth||0)>0;
+  const yrs=v=>{const y=v/yi; return y>=1?`${y.toFixed(y<10?1:0)} ปีของรายได้`:`${Math.max(1,Math.round(v/(mi||1)))} เดือนของรายได้`;};
+  /* likelihood: by event type (general insurance principle, age 30–45) · impact: loss size vs 1 year of income (team threshold) */
+  const items=[];
+  const add=(name,lik,loss,ok,status,why,act)=>{ const hiImp=loss>=yi; const q=lik==="hi"?(hiImp?"avoid":"reduce"):(hiImp?"transfer":"retain"); items.push({name,q,ok,status,why,act}); };
+  add("เสียชีวิต","lo",R.needD,R.gapD<=0,
+      R.gapD<=0?"ความคุ้มครองเพียงพอ":`ยังขาด ${fmtM(R.gapD)}`,
+      `เกิดน้อยในวัย 30–45 · ถ้าเกิด ครอบครัวต้องใช้ ${fmtM(R.needD)} (${yrs(R.needD)})`,
+      R.gapD<=0?"ไม่ต้องซื้อเพิ่ม ทบทวนเมื่อภาระเปลี่ยน":(R.needD>=yi?"ส่วนที่ขาด: ประกันชีวิตแบบเน้นความคุ้มครอง":"ส่วนที่ขาด: เก็บเงินออมเพิ่ม"));
+  add("ป่วยหนัก / โรคร้ายแรง","lo",R.needC,R.gapC<=0,
+      R.gapC<=0?"ความคุ้มครองเพียงพอ":`ยังขาด ${fmtM(R.gapC)}`,
+      `เกิดน้อยแต่เกิดได้ · ค่ารักษา + รายได้ที่หายไป ${fmtM(R.needC)} (${yrs(R.needC)})`,
+      R.gapC<=0?"ไม่ต้องซื้อเพิ่ม":(R.needC>=yi?"ส่วนที่ขาด: ประกันสุขภาพ / โรคร้ายแรงแบบเงินก้อน":"ส่วนที่ขาด: เก็บเงินสำรองเพิ่ม"));
+  add("เจ็บป่วยเล็กน้อย","hi",0,true,
+      hasH?"มีประกันสุขภาพ + ประกันสังคม":"ประกันสังคมรองรับค่ารักษา",
+      "เกิดบ่อย แต่ค่าใช้จ่ายต่อครั้งไม่มาก",
+      "ดูแลสุขภาพ ตรวจประจำปี ใช้สิทธิ์ที่มีอยู่ ไม่ต้องซื้อเพิ่มเพื่อเรื่องนี้");
+  add("ค่าใช้จ่ายฉุกเฉิน","lo",Math.max(emerg,1),sav>=emerg,
+      sav>=emerg?"เงินสำรองครบ 3 เดือน":`เงินสำรองยังขาด ${fmt(emerg-sav)}`,
+      `เช่น ซ่อมรถ ซ่อมบ้าน ขาดรายได้ช่วงสั้น · ประมาณ ${fmt(emerg)} บาท (ค่าใช้จ่ายบ้าน 3 เดือน)`,
+      sav>=emerg?"รักษาเงินสำรองไว้":"เก็บเงินสำรองเอง ถูกกว่าจ่ายเบี้ยประกัน");
+  if(grp>0) add("เปลี่ยนงาน / ออกจากงาน","hi",grp,false,
+      `ความคุ้มครองหาย ${fmtM(grp)}`,
+      `เปลี่ยนงานเป็นเรื่องปกติ · ประกันกลุ่ม ${fmtM(grp)} หายทันทีที่ลาออก (${yrs(grp)})`,
+      grp>=yi?"อย่าพึ่งสวัสดิการบริษัทอย่างเดียว เตรียมความคุ้มครองที่ติดตัว":"ถาม HR ว่าแปลงเป็นกรมธรรม์ส่วนตัวได้ไหม และมีเงินสำรองรองรับ");
+  if(mi && out/mi>=0.7) add("ภาระรายจ่ายสูง","hi",yi,false,
+      `${Math.round(out/mi*100)}% ของรายได้`,
+      "เกิดขึ้นอยู่แล้วทุกเดือน และทำให้รับเหตุไม่คาดฝันได้น้อย",
+      "ไม่ก่อหนี้เพิ่ม ทบทวนรายจ่ายก่อนเพิ่มความคุ้มครอง");
+  const Qd={reduce:["ลดโอกาส","Reduce","เกิดบ่อย · กระทบไม่มาก","ป้องกันและใช้สิทธิ์ที่มี","q-reduce"],
+            avoid:["หลีกเลี่ยง","Avoid","เกิดบ่อย · กระทบหนัก","ลดหรือเลี่ยงต้นเหตุ","q-avoid"],
+            retain:["รับไว้เอง","Retain","เกิดน้อย · กระทบไม่มาก","ใช้เงินสำรองของตัวเอง","q-retain"],
+            transfer:["โอนความเสี่ยง","Transfer","เกิดน้อย · กระทบหนัก","รับเองไม่ไหว ให้ประกันรับแทน · มีพอแล้วไม่ต้องซื้อเพิ่ม","q-transfer"]};
+  const chip=it=>`<details class="mx-chip ${it.ok?"ok":""}"><summary><i>${it.ok?"✓":"!"}</i><span><b>${it.name}</b><small class="st">${it.status}</small></span></summary><div class="mx-d"><p><em>ทำไมอยู่ช่องนี้:</em> ${it.why}</p><p><em>ควรทำ:</em> ${it.act}</p></div></details>`;
+  const cell=k=>{ const d=Qd[k], L=items.filter(i=>i.q===k); return `<div class="mx-c ${d[4]}"><div class="mx-ch"><b>${d[0]}</b><span>${d[1]}</span></div><small class="mx-lv">${d[2]}</small><p>${d[3]}</p><div class="mx-chips">${L.length?L.map(chip).join(""):`<span class="mx-none">ไม่มีความเสี่ยงในช่องนี้</span>`}</div></div>`; };
+  const okN=items.filter(i=>i.ok).length;
+  return `<section class="rsec rv"><div class="rsec-h"><span class="eyebrow">จัดลำดับ</span><h2>ความเสี่ยงแต่ละเรื่อง ควรจัดการแบบไหน</h2><p>หลัก Risk Management Matrix: จัดช่องจาก <b>โอกาสเกิด</b> × <b>ความรุนแรงถ้าเกิด</b> แล้วดูว่าที่มีอยู่<b>พอแล้วหรือยัง</b> ไม่ใช่ทุกเรื่องต้องซื้อประกัน</p></div>
+   <div><div class="mx-sum"><span class="ok"><i>✓</i> เพียงพอแล้ว ${okN} เรื่อง</span><span class="bad"><i>!</i> ต้องจัดการ ${items.length-okN} เรื่อง</span><span class="tip">แตะแต่ละรายการเพื่อดูเหตุผล</span></div>
+    <div class="mx"><div class="mx-ax y"><span>เกิดบ่อย</span><span>เกิดน้อย</span></div>
+    <div class="mx-ax x"><span>ถ้าเกิด กระทบไม่มาก</span><span>ถ้าเกิด กระทบหนัก</span></div>
+    <div class="mx-g">${cell("reduce")}${cell("avoid")}${cell("retain")}${cell("transfer")}</div></div>
+    <p class="disc-small"><b>วิธีจัดช่อง:</b> โอกาสเกิดจัดตามประเภทเหตุการณ์สำหรับคนวัย 30–45 (หลักทั่วไปของการประกันภัย ไม่ใช่สถิติรายบุคคล) · กระทบหนัก = ความเสียหายตั้งแต่ 1 ปีของรายได้ขึ้นไป (เกณฑ์ที่ทีมกำหนด) · ช่องบอก<b>วิธี</b>จัดการ ส่วนสถานะ ✓/! บอกว่า<b>ต้องทำเพิ่มไหม</b></p></div></section>`;
 }
 function setRTab(n){
   document.querySelectorAll(".rtab").forEach((b,i)=>{ b.setAttribute("aria-selected",String(i===n)); b.tabIndex=i===n?0:-1; });
@@ -1972,10 +2141,10 @@ function renderResult(){
   const sayC = (R.gapC?`ค่ารักษาและค่าใช้จ่ายบ้านช่วงหยุดงาน ${A.k_months} เดือน ที่ยังไม่มีเงินรองรับ`:"สิ่งที่มีอยู่รองรับได้แล้ว")+` · ก้อนใหญ่สุดคือ <b>${bigC[0]}</b> ${fmtM(bigC[1])} บาท`;
   app.innerHTML=`<div id="psum">${summarySheet(R)}</div>
   <header class="rep-head"><div class="wrap">
-    <div class="rep-meta"><span class="eyebrow">รายงานความคุ้มครองของคุณ</span><span class="id">${date} · คำนวณในเครื่องคุณ ไม่มีการเก็บข้อมูล</span></div>
+    <div class="rep-meta"><span class="eyebrow">รายงานความคุ้มครองของคุณ</span><span class="id">${date} · ระบบประมวลผลข้อมูลบนอุปกรณ์ของคุณ โดยไม่มีการจัดเก็บหรือส่งข้อมูลไปยังเซิร์ฟเวอร์</span></div>
     <div class="ov">
       <div><span class="chip-st ${ovc}">ภาพรวม: ${ovs}</span><h1>${headline}</h1>
-      ${S.unsure.size?`<p class="rep-note">${ICON.info}<span>${S.unsure.size} ข้อที่ตอบ “ไม่แน่ใจ” ใช้ค่ากลางจากผลสำรวจ ตัวเลขจริงอาจต่างจากนี้</span></p>`:""}
+      ${unsNote()}
       ${S.test?`<p class="rep-note" style="background:#fff3d6;border-radius:12px;padding:10px 12px">${ICON.info}<span><b>ผู้ทดสอบ:</b> อ่านผลเสร็จแล้ว เลื่อนลงล่างสุด กด "ทำแบบทดสอบหลังใช้" อีกประมาณ 1 นาที แล้วจะได้รหัสส่งกลับ</span></p>`:""}</div>
     </div>
   </div></header>
@@ -1988,10 +2157,11 @@ function renderResult(){
 
     <div class="rpanel" id="rp0" role="tabpanel" aria-labelledby="rt0">
       <div class="cases">
-        ${caseCard({title:"ถ้าคุณเสียชีวิต",q:"ครอบครัวจะมีเงินพอใช้ชีวิตต่อไหม",have:R.haveD,need:R.needD,cov:R.covD,say:sayD})}
-        ${caseCard({title:`ถ้าคุณป่วยหนัก หยุดงาน ${A.k_months} เดือน`,q:"จะมีเงินพอทั้งค่ารักษาและค่าใช้จ่ายบ้านไหม",have:R.haveC,need:R.needC,cov:R.covC,say:sayC})}
+        ${caseCard({title:"ถ้าคุณเสียชีวิต",q:"ครอบครัวจะมีเงินพอใช้ชีวิตต่อไหม",have:R.haveD,need:R.needD,cov:R.covD,say:sayD,cid:"calcD",calc:calcLine(R.d,NEED_D,R.haveD,R.needD)})}
+        ${caseCard({title:`ถ้าคุณป่วยหนัก หยุดงาน ${A.k_months} เดือน`,q:"จะมีเงินพอทั้งค่ารักษาและค่าใช้จ่ายบ้านไหม",have:R.haveC,need:R.needC,cov:R.covC,say:sayC,note:payNote(R),cid:"calcC",calc:calcLine(R.c,NEED_C,R.haveC,R.needC)})}
       </div>
       ${whyBlock(R)}
+      ${riskMatrix(R)}
       <section class="rsec rv"><div class="rsec-h"><span class="eyebrow">ขั้นต่อไป</span><h2>แล้วควรทำอะไรก่อน</h2><p>เรียงตามสถานการณ์ของคุณ ถ้างบจำกัดให้เริ่มจากข้อแรก</p></div>
         <div>${roadmap(R)}
         <p class="disc-small">บอกเพียง <b>ประเภท</b> ความคุ้มครอง ไม่เสนอขายแบบประกันหรือบริษัทใด ก่อนตัดสินใจควรปรึกษาตัวแทนหรือนายหน้าที่มีใบอนุญาตจาก คปภ.</p>
@@ -2014,14 +2184,13 @@ function renderResult(){
           <label for="w3">เงินเก็บสำรอง <b id="w3v">+0</b></label><input id="w3" class="rng" type="range" min="0" max="1000000" step="50000" value="0">
           <div class="wi-out"><div><span>เงินที่ยังขาด ถ้าเสียชีวิต</span><b id="wd" class="num"></b></div><div><span>เงินที่ยังขาด ถ้าป่วยหนัก</span><b id="wc" class="num"></b></div><div><span>เงินที่มี ดูแลครอบครัวได้</span><b id="wr" class="num"></b></div></div>
         </div></section>
-      <section class="rsec rv"><div class="rsec-h"><span class="eyebrow">เทียบ</span><h2>เทียบกับคนวัยเดียวกัน</h2><p>ค่ากลางจากผู้ตอบแบบสำรวจ ${PEER.n} คน อายุ 30–45 ปี</p></div>
-        <div class="cmps">${cmpBars(R.gapD,PEER.death_med,"ช่องว่าง ถ้าเสียชีวิต")}${cmpBars(R.gapC,PEER.ci_med,"ช่องว่าง ถ้าป่วยหนัก")}</div></section>
+      
       <section class="rsec rv"><div class="rsec-h"><span class="eyebrow">สูตรคำนวณ</span><h2>ตัวเลขมาจากไหน</h2></div>
         <div>
           <details class="acc"><summary>สิ่งที่คุณมี คุ้มครองอะไร และไม่คุ้มครองอะไร ${ICON.down}</summary><div class="ex-grid">${explain(R)}</div></details>
-          <details class="acc"><summary>วิธีคำนวณ กรณีเสียชีวิต ${ICON.down}</summary>${ledgerTable(R.d,NEED_D,R.dh,HAVE_D,R.needD,R.haveD)}</details>
-          <details class="acc"><summary>วิธีคำนวณ กรณีป่วยหนัก ${ICON.down}</summary>${ledgerTable(R.c,NEED_C,R.ch,HAVE_C,R.needC,R.haveC)}</details>
-          <details class="acc"><summary>สมมติฐานที่ใช้ ${ICON.down}</summary>${assumptionTable(R)}</details>
+          <details class="acc" id="calcD"><summary>วิธีคำนวณ กรณีเสียชีวิต ${ICON.down}</summary>${ledgerTable(R.d,NEED_D,R.dh,HAVE_D,R.needD,R.haveD)}</details>
+          <details class="acc" id="calcC"><summary>วิธีคำนวณ กรณีป่วยหนัก ${ICON.down}</summary>${ledgerTable(R.c,NEED_C,R.ch,HAVE_C,R.needC,R.haveC)}${R.payUnknown?`<p class="disc-small">${payNote(R)}</p>`:""}</details>
+          <details class="acc" id="calcA"><summary>สมมติฐานที่ใช้ และเกณฑ์ที่ทีมกำหนด ${ICON.down}</summary>${assumptionTable(R)}</details>
           <details class="acc"><summary>แหล่งอ้างอิง ${REFS.length} แหล่ง ${ICON.down}</summary>${refList()}</details>
         </div></section>
     </div>
@@ -2029,6 +2198,7 @@ function renderResult(){
     <section class="rsec rep-end"><div class="rsec-h"><span class="eyebrow">เก็บผลไว้</span><h2>ดูตัวเลขครบแล้ว</h2><p>${S.test?"บันทึกเป็น PDF ได้ แล้วไปทำแบบทดสอบหลังใช้ต่อ เพื่อสร้างรหัสส่งทีม":"บันทึกรายงานนี้เป็น PDF หรือลองประเมินใหม่"}</p></div>
       <div class="rep-acts end">
         ${S.test?`<button class="btn btn-dark" onclick="go('quizPost')">ทำแบบทดสอบหลังใช้ ${ICON.right}</button><button class="btn btn-line" onclick="window.print()">${ICON.print} บันทึกเป็น PDF</button>`:`<button class="btn btn-dark" onclick="window.print()">${ICON.print} บันทึกเป็น PDF</button>`}
+        <button class="btn btn-line" onclick="go('review')">${ICON.pencil} แก้คำตอบ</button>
         <button class="btn btn-line" onclick="start(${S.test})">${ICON.redo} ประเมินใหม่</button>
         <button class="btn btn-line" onclick="go('home')">${ICON.home} หน้าแรก</button>
       </div></section>
