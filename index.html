@@ -1320,7 +1320,7 @@ const A = {
   debt_rate: 0.0375,     // B12
   sw_household:1, sw_education:1, sw_parent:1, sw_debt:1, sw_final:1, min_years:0, sw_edu_form:1
 };
-const PEER = { n:22, death_med:2947934, ci_med:690750, death_short:0.95, ci_short:0.73, cov_death:0.27, cov_ci:0.50 };
+const PEER = { n:22, death_med:2947934, ci_med:266000, death_short:0.95, ci_short:0.59, cov_death:0.27, cov_ci:0.58 };
 const SOURCES_NOTE = "ผลสำรวจพนักงานเอกชนอายุ 30–45 ปี n=37 (คำนวณเงินที่ขาดได้ 22 คน) · พ.ย. 2569";
 
 /* ---------- คำถาม (ช่วงคำตอบ = codebook) ---------- */
@@ -1410,19 +1410,20 @@ function compute(x, a=A){
 
 const REFS=[
  ["sick","สำนักงานประกันสังคม · สิทธิกรณีเจ็บป่วย ผู้ประกันตน ม.33 (เงินทดแทน 50% ของค่าจ้าง)","https://www.sso.go.th/wpr/uttaradit/service/กองทุนประกันสังคม_detail_detail_55_125_690/605_605"],
- ["sickdays","KTC · สรุประเบียบประกันสังคม: ครั้งละไม่เกิน 90 วัน ปีละไม่เกิน 180 วัน โรคเรื้อรังไม่เกิน 365 วัน","https://www.ktc.co.th/article/knowledge/update-social-security-regulations"],
+ ["sickdays","สำนักงานประกันสังคม (เอกสารบรรยายผ่าน BOI) · เงินทดแทนป่วย ครั้งละไม่เกิน 90 วัน ปีละไม่เกิน 180 วัน โรคเรื้อรังไม่เกิน 365 วัน","https://www.boi.go.th/upload/content/20240215%20TH%20Social%20Security.pdf"],
  ["wage","สำนักงานคณะกรรมการกฤษฎีกา · กฎกระทรวงค่าจ้างขั้นสูงที่ใช้คำนวณเงินสมทบ (17,500 บาท)","https://www.ocs.go.th/searchlaw/law-index/item/14702"],
  ["death","สำนักงานประกันสังคม · สิทธิกรณีเสียชีวิต (ค่าทำศพ 50,000 บาท)","https://www.sso.go.th/wpr/main/service/กองทุนประกันสังคม_detail_detail_1_125_693/231_231"],
  ["group","Chubb Thailand · สวัสดิการจากนายจ้างมีวงเงินจำกัดและหมดไปเมื่อออกจากงานหรือเกษียณ","https://www.chubb.com/th-th/articles/personal/explore-essential-critical-illness-insurance.html"],
  ["ci","ผู้จัดการออนไลน์ · ประกันโรคร้ายแรงจ่ายเงินก้อนเมื่อตรวจพบโรคตามเงื่อนไข","https://mgronline.com/business/detail/9690000003508"],
  ["mrta","กรุงเทพประกันชีวิต · MRTA คุ้มครองหนี้บ้านกรณีเสียชีวิตหรือทุพพลภาพถาวร","https://www.bangkoklife.com/MRTA/en/product/detail"],
- ["pvd","กรุงศรี The Coach · สมาชิกได้รับเงิน PVD คืนเมื่อออกจากงานหรือสิ้นสมาชิกภาพ (เช่น เสียชีวิต)","https://www.krungsri.com/th/krungsri-the-coach/life/retirement/employee-manage-provident-fund"],
+ ["pvd","ก.ล.ต. · เรื่องน่ารู้เกี่ยวกับผู้รับผลประโยชน์เงินกองทุนสำรองเลี้ยงชีพ (กรณีสมาชิกเสียชีวิต)","https://www.sec.or.th/TH/Template3/Articles/2565/300565.pdf"],
  ["life","สถาบันวิจัยประชากรและสังคม ม.มหิดล · Mahidol Population Gazette 2026 (อายุคาดหมายคงเหลือที่ 60 ปี)","https://ipsr.mahidol.ac.th/wp-content/uploads/2026/01/Gazette2026EN.pdf"],
  ["bond","ADB AsianBondsOnline · ผลตอบแทนพันธบัตรรัฐบาลไทย 10 ปี","https://asianbondsonline.adb.org/thailand/"],
  ["infl","ธนาคารแห่งประเทศไทย · ประมาณการเงินเฟ้อ","https://www.bot.or.th/th/thai-economy/economic-outlook.html"],
  ["funeral","แนวหน้า · ค่าใช้จ่ายงานศพ (กรณีศึกษา 50,000–150,000 บาท)","https://www.naewna.com/n/like-learn/exclusive-scoop/165539/"],
  ["wait","SCB · ระยะเวลารอคอยของประกันสุขภาพ/โรคร้ายแรง 30–120 วัน ขึ้นกับประเภทโรคและกรมธรรม์","https://www.scb.co.th/th/personal-banking/stories/protect-my-family/waiting-period.html"],
- ["survey","ผลสำรวจของทีม · พนักงานเอกชนอายุ 30–45 ปี n=37 (พ.ย. 2569)",""],
+ ["survey","ผลสำรวจของทีม · พนักงานเอกชนอายุ 30–45 ปี n=37 (พ.ย. 2569) · ค่าเรียน 63,456 บาท/คน/ปี (n=34) · ค่างวด 3.75% ของหนี้/เดือน (n=30) · ค่ารักษาที่ผู้ตอบประเมิน มัธยฐาน 300,000–700,000 บาท",""],
+ ["stop","JHEOR (2026) · ระยะหยุดงานของผู้ป่วยมะเร็ง 3–12 เดือน (ใช้เป็นฐานของสมมติฐาน 9 เดือน)","https://jheor.org/article/155597-modeling-financial-insolvency-and-income-loss-insurance-in-head-and-neck-cancer"],
 ];
 const RN=Object.fromEntries(REFS.map((r,i)=>[r[0],i+1]));
 const ref=(...ks)=>`<sup class="ref">${ks.map(k=>`<a href="#ref-${RN[k]}">${RN[k]}</a>`).join(",")}</sup>`;
@@ -1468,7 +1469,7 @@ function assumptionTable(R){
     ["ประกันสังคม เงินทดแทนตอนป่วย",fmt(A.sso_sick)+" บาท/เดือน","50% ของค่าจ้าง เพดาน 17,500 · นับสูงสุด 6 เดือน (180 วัน/ปี)"+ref("sick","wage","sickdays")],
     ["ค่ารักษาตอนป่วยหนัก",fmt(A.T_ci)+" บาท","ทีมกำหนดจากคำตอบในผลสำรวจและการวิเคราะห์ของทีม"+ref("survey")+" · ค่าจริงขึ้นกับโรคและโรงพยาบาล"],
     ["ค่าผ่อนหนี้ ถ้าไม่ทราบยอด","ไม่เดา","คำนวณกลับว่ารองรับค่างวดได้สูงสุดเดือนละเท่าไร = (สิ่งที่มี − ค่ารักษา − ค่าใช้จ่ายบ้านและพ่อแม่ช่วงหยุดงาน) ÷ "+A.k_months+" เดือน"],
-    ["หยุดงานเพราะป่วย",A.k_months+" เดือน","สมมติฐานของทีม 6–12 เดือน"],
+    ["หยุดงานเพราะป่วย",A.k_months+" เดือน","สมมติฐานของทีม กึ่งกลางช่วง 6–12 เดือน"+ref("stop")],
   ];
   const team=[
     ["ผลกระทบ \"หนัก\" ใน Risk Matrix","≥ รายได้ 1 ปี","ความเสียหายรวมถ้าเกิดเหตุ เทียบกับรายได้ทั้งปีของคุณ"],
